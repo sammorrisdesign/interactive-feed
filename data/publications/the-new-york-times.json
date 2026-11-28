@@ -1,6 +1,15 @@
 {
-  "lastUpdated": "2026-11-28T13:51:21.303Z",
+  "lastUpdated": "2026-11-28T21:30:29.927Z",
   "articles": [
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/11/28/us/earthquake-los-angeles.html",
+      "headline": "Maps: 5.0-Magnitude Earthquake Strikes Offshore Near Los Angeles",
+      "image": "https://static01.nyt.com/images/2026/11/28/world/28wea-quake-tracker-north-pacific-ocean-nyt4jbuo-v2-index/28wea-quake-tracker-north-pacific-ocean-nyt4jbuo-v2-index-articleLarge-v15.jpg",
+      "timestamp": "2026-11-28T17:55:42.000Z",
+      "isTemplated": false
+    },
     {
       "publication": "The New York Times",
       "blueSkyHandle": "nytimes.com",
