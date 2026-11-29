@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28T21:30:31.105Z",
+  "lastUpdated": "2026-11-29T11:27:20.623Z",
   "articles": [
     {
       "publication": "South China Morning Post",
@@ -7,6 +7,14 @@
       "headline": "Lessons from a tragedy\n",
       "image": "https://cdn.i-scmp.com/sites/default/files/styles/540x360/public/d8/images/2026/10/29/cover-cms.jpg?itok=vEB9_ChL&v=1793267107",
       "timestamp": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "publication": "NZZ",
+      "blueSkyHandle": "nzz.ch",
+      "url": "https://www.nzz.ch/visuals/alle-resultate-zu-den-abstimmungen-in-der-schweiz-vom-29-november-ld.10072602",
+      "headline": "Alle Resultate zu den Abstimmungen in der Schweiz vom 29. November",
+      "image": "https://img-msp-prod.nzz.ch/2026/11/24/bc50529b-0a39-477c-bf6c-1ed968c80756.png?width=1200&height=675&fit=bounds&quality=75&auto=webp&crop=2401,1351,x0,y0&wmark=nzz",
+      "timestamp": "2026-11-29T10:00:00.000Z"
     },
     {
       "publication": "The New York Times",
