@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T11:27:20.623Z",
+  "lastUpdated": "2026-11-29T19:29:28.830Z",
   "articles": [
     {
       "publication": "South China Morning Post",
@@ -7,6 +7,22 @@
       "headline": "Lessons from a tragedy\n",
       "image": "https://cdn.i-scmp.com/sites/default/files/styles/540x360/public/d8/images/2026/10/29/cover-cms.jpg?itok=vEB9_ChL&v=1793267107",
       "timestamp": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results",
+      "headline": "Spanish general election 2026: live results",
+      "image": "https://i.guim.co.uk/img/media/7758e7119b60e238dddc8ffffcb7c444a0365a32/625_0_3750_3000/master/3750.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=ab119b9b7770520c38b853e1a2bf7a2f",
+      "timestamp": "2026-11-29T18:30:47.000Z"
+    },
+    {
+      "publication": "Reuters",
+      "blueSkyHandle": "reuters.com",
+      "url": "https://www.reuters.com/world/europe/live-spain-election-results-2026-11-28/",
+      "headline": "Live Spain election results",
+      "image": "https://www.reuters.com/resizer/v2/KJJXOOS2FFCEXM7JID6LHVLFCI.jpg?auth=46735d1098b720ea8c1ca8e0ed57f27658c53e96ba7ad1c12b04cc7d9befdb80&width=1200&quality=80",
+      "timestamp": "2026-11-29T15:48:49.014Z"
     },
     {
       "publication": "NZZ",
