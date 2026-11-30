@@ -1,6 +1,33 @@
 {
-  "lastUpdated": "2026-11-30T10:59:52.863Z",
+  "lastUpdated": "2026-11-30T23:58:39.328Z",
   "articles": [
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/11/30/us/earthquake-nevada-reno.html",
+      "headline": "Map: 4.4-Magnitude Earthquake Shakes Nevada",
+      "image": "https://static01.nyt.com/images/2026/11/30/world/30wea-quake-tracker-nevada-nyti694a-v2-index/30wea-quake-tracker-nevada-nyti694a-v2-index-articleLarge-v21.jpg",
+      "timestamp": "2026-11-30T18:28:46.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/11/30/espanol/terremoto-mexico-oaxaca.html",
+      "headline": "Un fuerte sismo sacude el sur de México",
+      "image": "https://static01.nyt.com/images/2026/11/30/world/30wea-quake-tracker-mexico-nytev3wy-v2-index/30wea-quake-tracker-mexico-nytev3wy-v2-index-articleLarge-v4.jpg",
+      "timestamp": "2026-11-30T14:39:36.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/11/30/world/americas/earthquake-mexico.html",
+      "headline": "Map: Strong Earthquake Shakes Southern Mexico",
+      "image": "https://static01.nyt.com/images/2026/11/30/world/30wea-quake-tracker-mexico-nytev3wy-v2-index/30wea-quake-tracker-mexico-nytev3wy-v2-index-articleLarge-v4.jpg",
+      "timestamp": "2026-11-30T13:59:59.000Z",
+      "isTemplated": false
+    },
     {
       "publication": "The New York Times",
       "blueSkyHandle": "nytimes.com",

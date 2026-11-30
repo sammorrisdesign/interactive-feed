@@ -1,6 +1,38 @@
 {
-  "lastUpdated": "2026-11-29T19:29:27.345Z",
+  "lastUpdated": "2026-11-30T23:58:39.303Z",
   "articles": [
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/australia-news/ng-interactive/2026/dec/01/victorian-election-results-2026-live-tracker-victoria-state-poll-who-won-vic-votes-count-map-seats-latest-update",
+      "headline": "Live Victorian election results 2026: votes tracker, latest VEC seat count, Vic electorate map, swing seats, upper house counts",
+      "image": "https://i.guim.co.uk/img/media/f9fc55f2001ddc742f5ca2426aabcecfca23c19a/0_0_2000_1600/master/2000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f8577a77fd9b26c64c66fa6a11679e35",
+      "timestamp": "2026-11-30T23:20:58.000Z"
+    },
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/us-news/ng-interactive/2026/nov/30/emt-life-experience",
+      "headline": "Death, blood and jello: my life as an EMT, keeping people alive – whether they want it or not",
+      "image": "https://i.guim.co.uk/img/media/00d3baf1f4225cc9d598d815b62d72eb47c87f66/0_0_3000_2400/master/3000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=fc83885391986c37518bd3546cd4402a",
+      "timestamp": "2026-11-30T12:00:56.000Z"
+    },
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/us-news/ng-interactive/2026/nov/30/amazon-dark-patterns-price-fixing-lawsuits",
+      "headline": " ‘Almost impossible to escape’: how Amazon won millions of customers – then ensnared them",
+      "image": "https://i.guim.co.uk/img/media/e553f5302dec46cb19d974c1dcb1eb9e4a99a2da/0_315_4274_3417/master/4274.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=090c8c541526ff41937724de7fe76a86",
+      "timestamp": "2026-11-30T12:00:53.000Z"
+    },
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/global-development/ng-interactive/2026/nov/25/ghost-strikes-the-rise-of-drone-superpowers-fuelling-remote-killing-of-thousands-of-civilians-with-impunity",
+      "headline": "Ghost strikes: the new drone superpowers raining death from above",
+      "image": "https://i.guim.co.uk/img/media/78646f64018549efe8fdf7a8eec4b47dfb10c17a/1_0_4998_4000/master/4998.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=168f1a54d45706e4721bcc04743af3e1",
+      "timestamp": "2026-11-25T06:00:07.000Z"
+    },
     {
       "publication": "The Guardian",
       "blueSkyHandle": "theguardian.com",
