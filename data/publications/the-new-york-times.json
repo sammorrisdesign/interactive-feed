@@ -1,6 +1,51 @@
 {
-  "lastUpdated": "2026-11-30T23:58:39.328Z",
+  "lastUpdated": "2026-12-01T15:07:42.839Z",
   "articles": [
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/01/us/jensen-huang-nvidia-statement.html",
+      "headline": "Read Jensen Huang’s Statement to Congress",
+      "image": "https://static01.nyt.com/images/2026/12/01/doc-20261201-statement-of-jen-promo/doc-20261201-statement-of-jen-promo-articleLarge.png",
+      "timestamp": "2026-12-01T14:51:25.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/01/books/cool-machine-colson-whitehead-10-best-books.html",
+      "headline": "This Is One of Our 10 Best Books of 2026. The First Page Shows You Why.",
+      "image": "https://static01.nyt.com/images/2026/12/01/books/01cool-machine-promo/01cool-machine-promo-articleLarge.jpg",
+      "timestamp": "2026-12-01T10:04:09.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/01/nyregion/nyc-traffic-management-center.html",
+      "headline": "Red Light, Green Light: Inside the Center That Fights New York Gridlock",
+      "image": "https://static01.nyt.com/images/2026/11/24/24visualUploader-30262-cover/24visualUploader-30262-cover-articleLarge.jpg",
+      "timestamp": "2026-12-01T08:00:01.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/11/30/nyregion/citi-bike-nyc-workers.html",
+      "headline": "Who Fixes the 2,500 Citi Bike Stations in New York City?",
+      "image": "https://static01.nyt.com/images/2026/11/30/multimedia/CITIBIKE-PROMO-01-thfq/CITIBIKE-PROMO-01-thfq-articleLarge.jpg",
+      "timestamp": "2026-12-01T02:38:44.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/11/30/us/supreme-court-guns-ar-15.html",
+      "headline": "Guns Have Evolved. The Supreme Court Will Consider How Much.",
+      "image": "https://static01.nyt.com/images/2026/11/30/multimedia/2026-11-19-supreme-court-assault-weapons-ban-index/2026-11-19-supreme-court-assault-weapons-ban-index-articleLarge.jpg",
+      "timestamp": "2026-12-01T01:46:16.000Z",
+      "isTemplated": false
+    },
     {
       "publication": "The New York Times",
       "blueSkyHandle": "nytimes.com",
