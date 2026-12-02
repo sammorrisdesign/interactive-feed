@@ -1,6 +1,94 @@
 {
-  "lastUpdated": "2026-12-01T15:07:48.266Z",
+  "lastUpdated": "2026-12-02T13:11:31.370Z",
   "articles": [
+    {
+      "publication": "Texas Monthly",
+      "blueSkyHandle": "texasmonthly.bsky.social",
+      "url": "https://www.texasmonthly.com/interactive/best-things-in-texas-2026/",
+      "image": "https://img.texasmonthly.com/2026/11/Best-Things-in-Texas-2026-feat.jpg?auto=compress&crop=faces&fit=fit&fm=pjpg&ixlib=php-3.3.1&q=45",
+      "timestamp": "2026-12-02T12:00:00.000Z"
+    },
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/02/ice-detention-pregnancy",
+      "headline": "Revealed: ICE detained 800 pregnant immigrants for unprecedented lengths of time",
+      "image": "https://i.guim.co.uk/img/media/edf140fc44c139783ca38864ff706afc1f227489/1_0_3543_2835/master/3543.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=9d52912306a7f6271289b1cc34f55bec",
+      "timestamp": "2026-12-02T11:00:30.000Z"
+    },
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/music/ng-interactive/2026/dec/02/the-20-best-songs-of-2026",
+      "headline": "The 20 best songs of 2026",
+      "image": "https://i.guim.co.uk/img/media/fae146acc784af5694cbbbbcb4bcd31c4256fbb1/0_570_4000_3201/master/4000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=73c7f0ac124ef0741f831f52f0d1eeb8",
+      "timestamp": "2026-12-02T06:00:24.000Z"
+    },
+    {
+      "publication": "Tages-Anzeiger",
+      "url": "https://www.tagesanzeiger.ch/rosstat-leak-tausende-auslaender-fielen-fuer-russland-800902728395",
+      "headline": "Leak geheimer russischer Daten: Tausende Ausländer starben schon in Putins Krieg – aus diesen Ländern kamen sie",
+      "timestamp": "2026-12-02T04:52:00.000Z"
+    },
+    {
+      "publication": "NZZ",
+      "blueSkyHandle": "nzz.ch",
+      "url": "https://www.nzz.ch/visuals/wie-viel-zusaetzlicher-wohnraum-steckt-in-ihrer-gemeinde-erkunden-sie-unsere-interaktive-karte-ld.10070250",
+      "headline": "Wie viel zusätzlicher Wohnraum steckt in Ihrer Gemeinde? Erkunden Sie unsere interaktive Karte",
+      "image": "https://img-msp-prod.nzz.ch/2026/11/30/6a2e01ba-dddd-4650-afce-ceaf1b56ba29.gif?width=1200&height=675&fit=bounds&quality=75&auto=webp&crop=1920,1080,x0,y180&wmark=nzz",
+      "timestamp": "2026-12-02T04:30:00.000Z"
+    },
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/australia-news/ng-interactive/2026/dec/02/victoria-election-results-detailed-map-shows-how-votes-were-won-and-lost-each-polling-booth",
+      "headline": "Booth-by-booth: see how the Victorian election was won and lost with this detailed map",
+      "image": "https://i.guim.co.uk/img/media/50b118724d1ed5bde89b2f8e07601cc1e472b2ce/0_0_1300_1040/master/1300.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=511af6542711f197a5fde8441da25d46",
+      "timestamp": "2026-12-02T01:12:24.000Z"
+    },
+    {
+      "publication": "The Washington Post",
+      "blueSkyHandle": "washingtonpost.com",
+      "url": "https://www.washingtonpost.com/investigations/interactive/2026/12/02/more-americas-sickest-patients-are-waiting-30-minutes-or-longer-an-ambulance/",
+      "headline": "They called 911. Then, they waited.",
+      "image": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/T46EKUIS6NHATJGHBODXUWPHDM.jpg&w=300",
+      "timestamp": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/01/us/house-permitting-reform.html",
+      "headline": "How Every House Member Voted on Fast Tracking Energy Projects",
+      "image": "https://static01.nyt.com/images/2026/12/01/us/house-permitting-reform-promo/house-permitting-reform-promo-articleLarge-v3.png",
+      "timestamp": "2026-12-01T23:44:51.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/australia-news/ng-interactive/2026/dec/02/victoria-election-results-2026-victorian-who-won-vic-state-poll-latest-votes-count-map-seats-upper-house",
+      "headline": "Live Victoria election results 2026: votes tracker, latest VEC seat count, Vic electorate map, swing seats, upper house counts",
+      "image": "https://i.guim.co.uk/img/media/f9fc55f2001ddc742f5ca2426aabcecfca23c19a/0_0_2000_1600/master/2000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f8577a77fd9b26c64c66fa6a11679e35",
+      "timestamp": "2026-12-01T20:21:47.000Z"
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/01/us/elections/results-mississippi-state-house-specials.html",
+      "headline": "Mississippi Special Runoff Election Results",
+      "image": "https://static01.nyt.com/images/2026/12/01/multimedia/eln-POST-2026-12-01-state-ms-96a71b/eln-POST-2026-12-01-state-ms-96a71b-articleLarge.jpg",
+      "timestamp": "2026-12-01T17:37:35.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/01/us/elections/results-georgia-state-house-district-151-runoff.html",
+      "headline": "Georgia State House District 151 Runoff Election Results",
+      "image": "https://static01.nyt.com/images/2026/12/01/multimedia/eln-POST-2026-12-01-state-ga-6092c4/eln-POST-2026-12-01-state-ga-6092c4-articleLarge.jpg",
+      "timestamp": "2026-12-01T17:32:34.000Z",
+      "isTemplated": false
+    },
     {
       "publication": "The New York Times",
       "blueSkyHandle": "nytimes.com",
