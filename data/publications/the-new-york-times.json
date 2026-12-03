@@ -1,6 +1,24 @@
 {
-  "lastUpdated": "2026-12-02T13:11:22.025Z",
+  "lastUpdated": "2026-12-03T15:59:33.323Z",
   "articles": [
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/03/travel/things-to-do-north-lake-tahoe.html",
+      "headline": "36 Hours in North Lake Tahoe, Calif.",
+      "image": "https://static01.nyt.com/images/2026/12/03/multimedia/things-to-do-north-lake-tahoe-02-lpgz/things-to-do-north-lake-tahoe-02-lpgz-articleLarge-v9.jpg",
+      "timestamp": "2026-12-03T10:04:01.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/02/nyregion/brooklyn-building-collapse-funeral-guatemala.html",
+      "headline": "He Died in the Brooklyn Rubble. He Was Buried 2,000 Miles Away.",
+      "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02met-immigrant-burial-TOP-gqlv/02met-immigrant-burial-TOP-gqlv-articleLarge.jpg",
+      "timestamp": "2026-12-03T03:14:48.000Z",
+      "isTemplated": false
+    },
     {
       "publication": "The New York Times",
       "blueSkyHandle": "nytimes.com",

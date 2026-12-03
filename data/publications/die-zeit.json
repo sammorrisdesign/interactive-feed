@@ -1,6 +1,38 @@
 {
-  "lastUpdated": "2026-11-25T02:41:38.271Z",
+  "lastUpdated": "2026-12-03T15:59:32.658Z",
   "articles": [
+    {
+      "publication": "Die Zeit",
+      "blueSkyHandle": "zeit.de",
+      "url": "https://www.zeit.de/mobilitaet/deutsche-bahn-verspaetungen-ausfaelle-daten",
+      "headline": "Wie zuverlässig ist die Deutsche Bahn derzeit auf Ihrer Strecke?",
+      "image": "https://img.zeit.de/mobilitaet/2026-12/deutsche-bahn-verspaetungen-ausfaelle-daten-2026-teaser/super__767x511__mobile__scale_2",
+      "timestamp": "2026-12-02T09:07:50.444Z"
+    },
+    {
+      "publication": "Die Zeit",
+      "blueSkyHandle": "zeit.de",
+      "url": "https://www.zeit.de/politik/deutschland/2026-12/meinungsforschung-einigkeit-deutschland-klima-migration-daten",
+      "headline": " Auf diese 17 Dinge können wir uns einigen",
+      "image": "https://img.zeit.de/politik/deutschland/2026-11/meinungsforschung-einigkeit-deutschland-klima-migration-daten/super__767x511__mobile__scale_2",
+      "timestamp": "2026-12-01T09:29:58.033Z"
+    },
+    {
+      "publication": "Die Zeit",
+      "blueSkyHandle": "zeit.de",
+      "url": "https://www.zeit.de/zeit-magazin/2026-11/sueddeutschland-norddeutschland-region-einwohner-grenzen-dialekt",
+      "headline": "Wo liegen eigentlich Süddeutschland und Norddeutschland?",
+      "image": "https://img.zeit.de/zeit-magazin/leben/2026-11/sueddeutschland-norddeutschland-region-einwohner-grenzen-dialekt-teaserbild/super__767x511__mobile__scale_2",
+      "timestamp": "2026-11-27T08:34:09.322Z"
+    },
+    {
+      "publication": "Die Zeit",
+      "blueSkyHandle": "zeit.de",
+      "url": "https://www.zeit.de/politik/deutschland/2026-11/haushaltsausgaben-ministerien-verteilung-datenanalyse",
+      "headline": "Was mit den 561 Milliarden passiert ",
+      "image": "https://img.zeit.de/politik/deutschland/2026-11/bundeshaushalt-berlin-bundestag-bild/super__767x511__mobile__scale_2",
+      "timestamp": "2026-11-25T07:01:43.440Z"
+    },
     {
       "publication": "Die Zeit",
       "blueSkyHandle": "zeit.de",

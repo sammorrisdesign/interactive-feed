@@ -1,6 +1,22 @@
 {
-  "lastUpdated": "2026-12-02T13:11:21.994Z",
+  "lastUpdated": "2026-12-03T15:59:33.300Z",
   "articles": [
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/02/paramount-skydance-russia-mercenary",
+      "headline": "Top Paramount officials and Russia-based mercenary held secret talks during Warner Bros bidding war",
+      "image": "https://i.guim.co.uk/img/media/373110249d0431263646c8abdfce1ac84536e669/0_0_1500_1200/master/1500.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=44a7bdc80f9d00a209232eae9b590aed",
+      "timestamp": "2026-12-02T17:08:22.000Z"
+    },
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/media/ng-interactive/2026/nov/28/bob-woodward-memoir-secrets",
+      "headline": "‘Trump is a nightmare’: Bob Woodward on his memoir Secrets and the power of fear",
+      "image": "https://i.guim.co.uk/img/media/e5eebaafee3129e5a9f59ecf12533c0653918fa5/93_0_4673_3739/master/4673.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=4b8336a8eb2a79cb8eaa178b60bb9b97",
+      "timestamp": "2026-11-28T10:00:36.000Z"
+    },
     {
       "publication": "The Guardian",
       "blueSkyHandle": "theguardian.com",
