@@ -1,6 +1,72 @@
 {
-  "lastUpdated": "2026-12-03T15:59:42.477Z",
+  "lastUpdated": "2026-12-04T08:55:02.284Z",
   "articles": [
+    {
+      "publication": "The Straits Times",
+      "url": "https://www.straitstimes.com/multimedia/photos/today-in-pictures-dec-4-2026",
+      "headline": "Today in Pictures, Dec 4, 2026",
+      "image": "https://cassette.sphdigital.com.sg/image/straitstimes/ecc813dbb093de30957b31de768c35b1d0534abcd0bca12e806ec07265a31b88?t=og",
+      "timestamp": "2026-12-04T07:10:55.000Z"
+    },
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/australia-news/ng-interactive/2026/dec/04/victoria-election-results-2026-victorian-who-won-vic-state-poll-latest-votes-count-map-seats-upper-house",
+      "headline": "Full Victorian election results 2026: live votes tracker, latest VEC seat count, Vic electorate map, swing seats, upper house counts",
+      "image": "https://i.guim.co.uk/img/media/f9fc55f2001ddc742f5ca2426aabcecfca23c19a/0_0_2000_1600/master/2000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f8577a77fd9b26c64c66fa6a11679e35",
+      "timestamp": "2026-12-04T02:52:10.000Z"
+    },
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/australia-news/ng-interactive/2026/dec/04/victoria-election-results-2026-vic-how-my-polling-booth-near-me-voted-melbourne-poll-places-victorian-state-seats-count-vec",
+      "headline": "Booth-by-booth Victorian election results map: see where the 2026 state election was won and lost, and how polling booths near you voted",
+      "image": "https://i.guim.co.uk/img/media/50b118724d1ed5bde89b2f8e07601cc1e472b2ce/0_0_1300_1040/master/1300.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=511af6542711f197a5fde8441da25d46",
+      "timestamp": "2026-12-04T00:52:37.000Z"
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/obituaries/notable-deaths.html",
+      "headline": "Notable Deaths of 2026",
+      "image": "https://static01.nyt.com/images/2026/12/03/obituaries/notable-deaths-promo/notable-deaths-promo-articleLarge.jpg",
+      "timestamp": "2026-12-03T21:00:33.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/03/us/earthquake-southern-california.html",
+      "headline": "Map: 3.8-Magnitude Earthquake Shakes Southern California",
+      "image": "https://static01.nyt.com/images/2026/12/03/world/03wea-quake-tracker-southern-california-nytdvfp1-v2-index/03wea-quake-tracker-southern-california-nytdvfp1-v2-index-articleLarge-v46.jpg",
+      "timestamp": "2026-12-03T20:42:35.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "FT",
+      "blueSkyHandle": "data.ft.com",
+      "url": "https://www.ft.com/content/eb28cafa-b70f-4d12-ac16-1ffb04908c48",
+      "headline": "Record 2C of warming in November rings alarm on Earth’s stability, say scientists",
+      "timestamp": "2026-12-03T19:37:19.000Z"
+    },
+    {
+      "publication": "San Francisco Chronicle",
+      "blueSkyHandle": "sfchronicle.com",
+      "url": "https://www.sfchronicle.com/projects/drugged-driving-tests-oral-fluid/authorization-code/callback/",
+      "timestamp": "2026-12-03T12:05:25.000Z"
+    },
+    {
+      "publication": "San Francisco Chronicle",
+      "blueSkyHandle": "sfchronicle.com",
+      "url": "https://www.sfchronicle.com/projects/drugged-driving-tests-oral-fluid/_gatsby/slices/",
+      "timestamp": "2026-12-03T12:05:25.000Z"
+    },
+    {
+      "publication": "San Francisco Chronicle",
+      "blueSkyHandle": "sfchronicle.com",
+      "url": "https://www.sfchronicle.com/projects/drugged-driving-tests-oral-fluid/404/",
+      "timestamp": "2026-12-03T12:05:25.000Z"
+    },
     {
       "publication": "The New York Times",
       "blueSkyHandle": "nytimes.com",
@@ -214,6 +280,24 @@
       "timestamp": "2026-11-30T23:20:58.000Z"
     },
     {
+      "publication": "San Francisco Chronicle",
+      "blueSkyHandle": "sfchronicle.com",
+      "url": "https://www.sfchronicle.com/projects/irs-migration-2026/",
+      "timestamp": "2026-11-30T23:15:04.000Z"
+    },
+    {
+      "publication": "San Francisco Chronicle",
+      "blueSkyHandle": "sfchronicle.com",
+      "url": "https://www.sfchronicle.com/projects/irs-migration-2026/authorization-code/callback/",
+      "timestamp": "2026-11-30T23:15:04.000Z"
+    },
+    {
+      "publication": "San Francisco Chronicle",
+      "blueSkyHandle": "sfchronicle.com",
+      "url": "https://www.sfchronicle.com/projects/irs-migration-2026/_gatsby/slices/",
+      "timestamp": "2026-11-30T23:15:04.000Z"
+    },
+    {
       "publication": "Texas Monthly",
       "blueSkyHandle": "texasmonthly.bsky.social",
       "url": "https://www.texasmonthly.com/interactive/winter-texans-rio-grande-valley/",
@@ -387,6 +471,13 @@
       "image": "https://static01.nyt.com/images/2026/11/27/multimedia/flashback-promo-2026-11-28-6/flashback-promo-2026-11-28-6-articleLarge.jpg",
       "timestamp": "2026-11-27T16:50:20.000Z",
       "isTemplated": false
+    },
+    {
+      "publication": "San Francisco Chronicle",
+      "blueSkyHandle": "sfchronicle.com",
+      "url": "https://www.sfchronicle.com/projects/2026/front-page-covers-quiz-november-27/",
+      "image": "https://s.hdnux.com/photos/0/0/0/0/27145965/1/rawImage.jpg",
+      "timestamp": "2026-11-27T12:04:24.000Z"
     },
     {
       "publication": "NZZ",
@@ -188291,6 +188382,14 @@
       "twitterHandle": "SCMPgraphics",
       "url": "https://www.scmp.com/infographics/article/1287739/slice-profit",
       "timestamp": "2011-01-13T16:00:00.000Z"
+    },
+    {
+      "publication": "ABC Australia",
+      "blueSkyHandle": "news.abc.net.au",
+      "url": "https://www.abc.net.au/news/2026-12-04/temperatures-heatwave-climate-tracker/107399370",
+      "headline": "See capital city temperatures live as heatwave sweeps Australia",
+      "image": "https://live-production.wcms.abc-cdn.net.au/49c4b98987feae87bca74b77bd2bfc52?impolicy=wcms_crop_resize&cropH=948&cropW=1264&xPos=78&yPos=0&width=862&height=647",
+      "timestamp": null
     },
     {
       "publication": "ABC Australia",

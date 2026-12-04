@@ -1,6 +1,24 @@
 {
-  "lastUpdated": "2026-12-03T15:59:33.323Z",
+  "lastUpdated": "2026-12-04T08:54:55.886Z",
   "articles": [
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/obituaries/notable-deaths.html",
+      "headline": "Notable Deaths of 2026",
+      "image": "https://static01.nyt.com/images/2026/12/03/obituaries/notable-deaths-promo/notable-deaths-promo-articleLarge.jpg",
+      "timestamp": "2026-12-03T21:00:33.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/03/us/earthquake-southern-california.html",
+      "headline": "Map: 3.8-Magnitude Earthquake Shakes Southern California",
+      "image": "https://static01.nyt.com/images/2026/12/03/world/03wea-quake-tracker-southern-california-nytdvfp1-v2-index/03wea-quake-tracker-southern-california-nytdvfp1-v2-index-articleLarge-v46.jpg",
+      "timestamp": "2026-12-03T20:42:35.000Z",
+      "isTemplated": false
+    },
     {
       "publication": "The New York Times",
       "blueSkyHandle": "nytimes.com",

@@ -1,6 +1,14 @@
 {
-  "lastUpdated": "2026-11-23T22:09:12.053Z",
+  "lastUpdated": "2026-12-04T08:54:54.831Z",
   "articles": [
+    {
+      "publication": "ABC Australia",
+      "blueSkyHandle": "news.abc.net.au",
+      "url": "https://www.abc.net.au/news/2026-12-04/temperatures-heatwave-climate-tracker/107399370",
+      "headline": "See capital city temperatures live as heatwave sweeps Australia",
+      "image": "https://live-production.wcms.abc-cdn.net.au/49c4b98987feae87bca74b77bd2bfc52?impolicy=wcms_crop_resize&cropH=948&cropW=1264&xPos=78&yPos=0&width=862&height=647",
+      "timestamp": null
+    },
     {
       "publication": "ABC Australia",
       "blueSkyHandle": "news.abc.net.au",
