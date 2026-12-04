@@ -1,12 +1,69 @@
 {
-  "lastUpdated": "2026-12-04T08:55:02.284Z",
+  "lastUpdated": "2026-12-04T17:41:47.787Z",
   "articles": [
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/04/upshot/flashback.html",
+      "headline": "Flashback: Your Weekly History Quiz, Dec. 5, 2026",
+      "image": "https://static01.nyt.com/images/2026/12/04/multimedia/flashback-promo-2026-12-05-6/flashback-promo-2026-12-05-6-articleLarge.jpg",
+      "timestamp": "2026-12-04T16:58:29.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The Washington Post",
+      "blueSkyHandle": "washingtonpost.com",
+      "url": "https://www.washingtonpost.com/nation/interactive/2026/12/04/was-fanta-really-invented-nazi-germany-test-your-history-knowledge-with-our-quiz/",
+      "headline": "Was Fanta really invented in Nazi Germany? Test your history knowledge.",
+      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:k5nskatzhyxersjilvtnz4lh/bafkreigvrjx3rfjoq2ae6luhtgifha5zuzfmbm3kodg74hfudwuvi2gr7a",
+      "timestamp": "2026-12-04T16:30:07.676Z"
+    },
+    {
+      "publication": "Reuters",
+      "blueSkyHandle": "reuters.com",
+      "url": "https://www.reuters.com/world/asia-pacific/pomp-symbolism-mark-kim-jong-uns-first-state-visit-china-2026-12-04/",
+      "headline": "Pomp and symbolism mark Kim Jong Un’s first state visit to China",
+      "image": "https://www.reuters.com/resizer/v2/K22IEU7MTRFLTEH6WY64Q4IXSI.png?auth=6c7ba5b3d90a5b63b4bb4b3bea2798d9336dd92b9cb0ed41ee734c92fb746a06&width=1200&quality=80",
+      "timestamp": "2026-12-04T15:01:49.277Z"
+    },
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/australia-news/ng-interactive/2026/dec/05/bondi-shooting-attack-one-year-anniversary-australia-gun-control-laws-ntwnfb",
+      "headline": "Bondi was a chance to overhaul Australia’s gun laws. It’s been a year of missed opportunities",
+      "image": "https://i.guim.co.uk/img/media/334e4ad9287572a152f1037f08e60d0d4c98c06d/0_0_5353_4282/master/5353.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=74c204805afa0c4cf95bb8356564933a",
+      "timestamp": "2026-12-04T14:00:56.000Z"
+    },
+    {
+      "publication": "Die Zeit",
+      "blueSkyHandle": "zeit.de",
+      "url": "https://www.zeit.de/wissenschaft/2026-12/sprachquiz-dialekte-regiolekte-deutsch-kommunikation-test",
+      "headline": "Woher stammt dieser Dialekt?",
+      "image": "https://img.zeit.de/wissenschaft/2026-10/sprachquiz-dialekte-regiolekte-deutsch-kommunikation-test-bild/super__767x511__mobile__scale_2",
+      "timestamp": "2026-12-04T11:44:19.763Z"
+    },
+    {
+      "publication": "The Philadelphia Inquirer",
+      "blueSkyHandle": "inquirer.com",
+      "url": "https://inquirer.com/soccer/inq2/union-stay-go-roster-changes-cavan-sullivan-neil-pierre-20261204.html",
+      "headline": "Cavan Sullivan? Kai Wagner? Tell us which Union players should stay and see our votes.",
+      "image": "https://cloudfront-us-east-1.images.arcpublishing.com/pmn/2ODBU6UHGZABFAIA5GRYI5JEUI.jpg",
+      "timestamp": "2026-12-04T10:01:01.000Z"
+    },
     {
       "publication": "The Straits Times",
       "url": "https://www.straitstimes.com/multimedia/photos/today-in-pictures-dec-4-2026",
       "headline": "Today in Pictures, Dec 4, 2026",
       "image": "https://cassette.sphdigital.com.sg/image/straitstimes/ecc813dbb093de30957b31de768c35b1d0534abcd0bca12e806ec07265a31b88?t=og",
       "timestamp": "2026-12-04T07:10:55.000Z"
+    },
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/news/ng-interactive/2026/dec/04/revealed-the-failings-that-allowed-paedophile-nursery-worker-vincent-chan-to-abuse-children",
+      "headline": "Revealed: the failings that allowed paedophile nursery-worker Vincent Chan to abuse children | Sirin Kale",
+      "image": "https://i.guim.co.uk/img/media/5b25acf80e43293ef0c75c416a400af98aa79384/0_657_4000_3198/master/4000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=3637297bc61f22f7ecb972da4ebb3135",
+      "timestamp": "2026-12-04T05:00:37.000Z"
     },
     {
       "publication": "The Guardian",
@@ -66,6 +123,14 @@
       "blueSkyHandle": "sfchronicle.com",
       "url": "https://www.sfchronicle.com/projects/drugged-driving-tests-oral-fluid/404/",
       "timestamp": "2026-12-03T12:05:25.000Z"
+    },
+    {
+      "publication": "Die Zeit",
+      "blueSkyHandle": "zeit.de",
+      "url": "https://www.zeit.de/politik/ausland/2026-12/spionage-weltall-russland-bundeswehr-satelliten",
+      "headline": "So greift Russland im Weltall an",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/russland-teaserbild-bild/super__767x511__mobile__scale_2",
+      "timestamp": "2026-12-03T10:27:12.317Z"
     },
     {
       "publication": "The New York Times",

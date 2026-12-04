@@ -1,6 +1,22 @@
 {
-  "lastUpdated": "2026-12-03T15:59:32.658Z",
+  "lastUpdated": "2026-12-04T17:41:40.073Z",
   "articles": [
+    {
+      "publication": "Die Zeit",
+      "blueSkyHandle": "zeit.de",
+      "url": "https://www.zeit.de/wissenschaft/2026-12/sprachquiz-dialekte-regiolekte-deutsch-kommunikation-test",
+      "headline": "Woher stammt dieser Dialekt?",
+      "image": "https://img.zeit.de/wissenschaft/2026-10/sprachquiz-dialekte-regiolekte-deutsch-kommunikation-test-bild/super__767x511__mobile__scale_2",
+      "timestamp": "2026-12-04T11:44:19.763Z"
+    },
+    {
+      "publication": "Die Zeit",
+      "blueSkyHandle": "zeit.de",
+      "url": "https://www.zeit.de/politik/ausland/2026-12/spionage-weltall-russland-bundeswehr-satelliten",
+      "headline": "So greift Russland im Weltall an",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/russland-teaserbild-bild/super__767x511__mobile__scale_2",
+      "timestamp": "2026-12-03T10:27:12.317Z"
+    },
     {
       "publication": "Die Zeit",
       "blueSkyHandle": "zeit.de",
