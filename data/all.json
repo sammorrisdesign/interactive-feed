@@ -1,6 +1,14 @@
 {
-  "lastUpdated": "2026-12-04T17:41:47.787Z",
+  "lastUpdated": "2026-12-05T00:36:32.079Z",
   "articles": [
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/artanddesign/ng-interactive/2026/dec/05/full-throttle-canberra-national-gallery-blockbuster-car-show-is-subversive-transgressive-and-queer",
+      "headline": "Full Throttle: the National Gallery’s blockbuster car show is subversive, transgressive and queer",
+      "image": "https://i.guim.co.uk/img/media/4933828cb4e8527c3c75a0418f422e854462ed8b/292_393_4177_3342/master/4177.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=88d0fb7695ad7c30475f3054fd3e08b1",
+      "timestamp": "2026-12-04T19:00:05.000Z"
+    },
     {
       "publication": "The New York Times",
       "blueSkyHandle": "nytimes.com",
@@ -188447,6 +188455,14 @@
       "twitterHandle": "SCMPgraphics",
       "url": "https://www.scmp.com/infographics/article/1287739/slice-profit",
       "timestamp": "2011-01-13T16:00:00.000Z"
+    },
+    {
+      "publication": "ABC Australia",
+      "blueSkyHandle": "news.abc.net.au",
+      "url": "https://www.abc.net.au/news/2026-12-05/how-woolworths-misled-shoppers-accc-federal-court-decision/106692042",
+      "headline": "A visual guide to how Woolworths misled shoppers",
+      "image": "https://live-production.wcms.abc-cdn.net.au/6b927f6b1febb810634f6ee273ec703e?impolicy=wcms_crop_resize&cropH=2160&cropW=2880&xPos=180&yPos=0&width=862&height=647",
+      "timestamp": null
     },
     {
       "publication": "ABC Australia",

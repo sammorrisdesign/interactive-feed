@@ -1,6 +1,14 @@
 {
-  "lastUpdated": "2026-12-04T08:54:54.831Z",
+  "lastUpdated": "2026-12-05T00:36:28.832Z",
   "articles": [
+    {
+      "publication": "ABC Australia",
+      "blueSkyHandle": "news.abc.net.au",
+      "url": "https://www.abc.net.au/news/2026-12-05/how-woolworths-misled-shoppers-accc-federal-court-decision/106692042",
+      "headline": "A visual guide to how Woolworths misled shoppers",
+      "image": "https://live-production.wcms.abc-cdn.net.au/6b927f6b1febb810634f6ee273ec703e?impolicy=wcms_crop_resize&cropH=2160&cropW=2880&xPos=180&yPos=0&width=862&height=647",
+      "timestamp": null
+    },
     {
       "publication": "ABC Australia",
       "blueSkyHandle": "news.abc.net.au",
