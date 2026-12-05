@@ -1,6 +1,14 @@
 {
-  "lastUpdated": "2026-12-05T00:36:29.332Z",
+  "lastUpdated": "2026-12-05T08:45:06.034Z",
   "articles": [
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/film/ng-interactive/2026/dec/05/yay-or-nay-guardian-film-critics-on-this-weeks-uk-cinema-releases",
+      "headline": "Yay or nay? Guardian film critics on this week’s UK cinema releases",
+      "image": "https://i.guim.co.uk/img/media/1390982f9c3b630e4c5cda92847066bb99ff4d42/0_108_1080_864/master/1080.png?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=a451bd24d5a24da92dc1cce1ea1beedb",
+      "timestamp": "2026-12-05T06:00:20.000Z"
+    },
     {
       "publication": "The Guardian",
       "blueSkyHandle": "theguardian.com",

@@ -1,6 +1,24 @@
 {
-  "lastUpdated": "2026-12-04T17:41:40.932Z",
+  "lastUpdated": "2026-12-05T08:45:06.059Z",
   "articles": [
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/05/nyregion/routine-gail-bean.html",
+      "headline": "How an ‘Insecure’ and ‘Snowfall’ Actress Is Making Brooklyn Her Home",
+      "image": "https://static01.nyt.com/images/2026/12/03/multimedia/routine-gail-bean-promo-hcmk/routine-gail-bean-promo-hcmk-articleLarge.jpg",
+      "timestamp": "2026-12-05T08:00:07.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/04/us/04jensen-huang-nvidia-live-transcript.html",
+      "headline": "Read Jensen Huang’s Closed-Door Testimony to the House",
+      "image": "https://static01.nyt.com/images/2026/12/05/doc-1104070991-jensen-huang-d-promo/doc-1104070991-jensen-huang-d-promo-articleLarge.png",
+      "timestamp": "2026-12-05T01:04:14.000Z",
+      "isTemplated": false
+    },
     {
       "publication": "The New York Times",
       "blueSkyHandle": "nytimes.com",
