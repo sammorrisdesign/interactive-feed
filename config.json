@@ -735,6 +735,29 @@
       "sources": [
         {
           "type": "NewYorkTimesAPI"
+        },
+        {
+          "type": "XML",
+          "format": "Sitemap",
+          "path": "https://www.nytimes.com/sitemaps/new/news.xml.gz",
+          "filters": {
+            "in": {
+              "url": "/interactive"
+            },
+            "out": {
+              "headline": [
+                "Playoff",
+                "playoff",
+                "Read the document",
+                "New Paperbacks",
+                "Best of Late Night",
+                "To Do This Weekend",
+                "Paperbacks",
+                "News Quiz",
+                "Weekender"
+              ]
+            }
+          }
         }
       ]
     },

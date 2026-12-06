@@ -244,7 +244,14 @@ const fetchers = {
 
       if (feed?.filters?.out) {
         for (const key of Object.keys(feed.filters.out)) {
-          articles = articles.filter(article => !article[key].includes(feed.filters.out[key]))
+          const match = feed.filters.out[key];
+          if (typeof match == "string") {
+            articles = articles.filter(article => !article[key].includes(match))
+          } else if (typeof match == "object") {
+            for (const string of match) {
+              articles = articles.filter(article => !article[key].includes(string))
+            }
+          }
         }
       }
 
