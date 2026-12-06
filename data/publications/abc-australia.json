@@ -1,6 +1,22 @@
 {
-  "lastUpdated": "2026-12-05T00:36:28.832Z",
+  "lastUpdated": "2026-12-06T22:26:04.224Z",
   "articles": [
+    {
+      "publication": "ABC Australia",
+      "blueSkyHandle": "news.abc.net.au",
+      "url": "https://www.abc.net.au/news/2026-12-07/unemployment-call-out/107452976",
+      "headline": "What's it like to be unemployed right now?",
+      "image": "https://live-production.wcms.abc-cdn.net.au/66a0b28a8a0b66464b59a0b19282cc5f?impolicy=wcms_crop_resize&cropH=1080&cropW=1440&xPos=90&yPos=0&width=862&height=647",
+      "timestamp": null
+    },
+    {
+      "publication": "ABC Australia",
+      "blueSkyHandle": "news.abc.net.au",
+      "url": "https://www.abc.net.au/news/2026-12-07/is-australia-heading-for-recession-how-to-know/107424732",
+      "headline": "What three key economic signs are telling us about recession",
+      "image": "https://live-production.wcms.abc-cdn.net.au/31d3c7cda7520b4d15cfc136b9eb83ce?impolicy=wcms_crop_resize&cropH=1080&cropW=1440&xPos=0&yPos=0&width=862&height=647",
+      "timestamp": null
+    },
     {
       "publication": "ABC Australia",
       "blueSkyHandle": "news.abc.net.au",

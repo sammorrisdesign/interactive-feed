@@ -1,6 +1,14 @@
 {
-  "lastUpdated": "2026-12-06T15:10:48.453Z",
+  "lastUpdated": "2026-12-06T22:26:06.518Z",
   "articles": [
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/athletic/interactive/nhl-season-2026-projections-playoffs-forecast/scores-schedule-win-probabilities/",
+      "headline": "NHL 2026-27: Schedule, game projections and scores",
+      "image": "https://static01.nyt.com/athletic/uploads/wp/2026/11/16075137/slack-imgs-1024x683.jpg",
+      "timestamp": "2026-12-06T10:54:43.000Z"
+    },
     {
       "publication": "NZZ",
       "blueSkyHandle": "nzz.ch",
@@ -188534,6 +188542,22 @@
       "twitterHandle": "SCMPgraphics",
       "url": "https://www.scmp.com/infographics/article/1287739/slice-profit",
       "timestamp": "2011-01-13T16:00:00.000Z"
+    },
+    {
+      "publication": "ABC Australia",
+      "blueSkyHandle": "news.abc.net.au",
+      "url": "https://www.abc.net.au/news/2026-12-07/unemployment-call-out/107452976",
+      "headline": "What's it like to be unemployed right now?",
+      "image": "https://live-production.wcms.abc-cdn.net.au/66a0b28a8a0b66464b59a0b19282cc5f?impolicy=wcms_crop_resize&cropH=1080&cropW=1440&xPos=90&yPos=0&width=862&height=647",
+      "timestamp": null
+    },
+    {
+      "publication": "ABC Australia",
+      "blueSkyHandle": "news.abc.net.au",
+      "url": "https://www.abc.net.au/news/2026-12-07/is-australia-heading-for-recession-how-to-know/107424732",
+      "headline": "What three key economic signs are telling us about recession",
+      "image": "https://live-production.wcms.abc-cdn.net.au/31d3c7cda7520b4d15cfc136b9eb83ce?impolicy=wcms_crop_resize&cropH=1080&cropW=1440&xPos=0&yPos=0&width=862&height=647",
+      "timestamp": null
     },
     {
       "publication": "ABC Australia",
