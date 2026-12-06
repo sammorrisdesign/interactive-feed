@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T05:40:39.806Z",
+  "lastUpdated": "2026-12-06T15:10:48.453Z",
   "articles": [
     {
       "publication": "NZZ",
@@ -8,6 +8,22 @@
       "headline": "Jetzt streiten die Grossmächte auch über Pinguine: Die Weltpolitik erreicht die Antarktis",
       "image": "https://img-msp-prod.nzz.ch/2026/12/04/de72b267-1ae3-4fae-b068-b5665ea4665e.png?width=1200&height=674&fit=bounds&quality=75&auto=webp&crop=1890,1063,x15,y12&wmark=nzz",
       "timestamp": "2026-12-06T04:30:00.000Z"
+    },
+    {
+      "publication": "The Washington Post",
+      "blueSkyHandle": "washingtonpost.com",
+      "url": "https://www.washingtonpost.com/dc-md-va/interactive/2026/12/06/kennedy-center-is-closed-these-art-venues-remain-open-vibrant/",
+      "headline": "The Kennedy Center is closed. These art venues remain open and vibrant.",
+      "image": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/AQAH3FM5TTE3A5CZEMVESTIUU4.jpg&w=300",
+      "timestamp": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "publication": "The Washington Post",
+      "blueSkyHandle": "washingtonpost.com",
+      "url": "https://www.washingtonpost.com/investigations/interactive/2026/12/06/ride-along-with-ambulance-826-an-emt-paramedic-respond-emergency-calls/",
+      "headline": "When a 911 call comes in, they rush out. Seconds count, with lives on the line.",
+      "image": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/2BMGNJDKHK2JGWBXKI2HCEY7PE.JPG&w=300",
+      "timestamp": "2026-12-06T00:00:00.000Z"
     },
     {
       "publication": "The Guardian",
