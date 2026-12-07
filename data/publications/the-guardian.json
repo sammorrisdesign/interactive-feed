@@ -1,6 +1,30 @@
 {
-  "lastUpdated": "2026-12-05T17:43:31.832Z",
+  "lastUpdated": "2026-12-07T14:38:10.341Z",
   "articles": [
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/music/ng-interactive/2026/dec/07/50-best-albums-of-2026",
+      "headline": "The 50 best albums of 2026",
+      "image": "https://i.guim.co.uk/img/media/ffe9ea01941f44ec877d9d66648a44f6d497eb92/0_518_4000_3198/master/4000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=831f4f5ddef4f643e6a6b6c36fcf0b5a",
+      "timestamp": "2026-12-07T14:00:28.000Z"
+    },
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/australia-news/ng-interactive/2026/dec/07/lifesavers-2025-bondi-shooting-attack-anniversary-ntwnfb",
+      "headline": "In 1938 a deadly wave spurred Bondi lifesavers into action. In 2025 it was the sound of gunfire",
+      "image": "https://i.guim.co.uk/img/media/ada801a9183ac150fb3a9160bdea357f0d61f3d2/0_0_6663_5331/master/6663.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=757d650b5a92a42a82c964592ed00720",
+      "timestamp": "2026-12-07T13:59:07.000Z"
+    },
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/film/ng-interactive/2026/dec/07/naza-the-official-documentary",
+      "headline": "NAZA | the official documentary",
+      "image": "https://i.guim.co.uk/img/media/8414d5d21df8e4f65249c792a1f982c2aa26b2e4/0_0_2000_1600/master/2000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=a6b8eb7d2417f38400a7af92a962c874",
+      "timestamp": "2026-12-07T13:55:25.000Z"
+    },
     {
       "publication": "The Guardian",
       "blueSkyHandle": "theguardian.com",

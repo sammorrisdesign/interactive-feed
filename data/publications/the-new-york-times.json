@@ -1,6 +1,40 @@
 {
-  "lastUpdated": "2026-12-07T03:42:39.148Z",
+  "lastUpdated": "2026-12-07T14:38:10.373Z",
   "articles": [
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/07/opinion/midterm-elections-occasional-voters.html",
+      "headline": "‘It’s Basically Just Rich People Getting Richer’: 11 Americans on Why They Don’t Always Vote and Why They Did in 2026",
+      "image": "https://static01.nyt.com/images/2026/11/30/opinion/30focusgroup/30focusgroup-articleLarge.jpg",
+      "timestamp": "2026-12-07T10:02:03.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/07/nyregion/nyc-budgeting-affordability-whitmoyer.html",
+      "headline": "How a Family of 5 Lives on $150,700 in Flatbush, Brooklyn",
+      "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07met-affordingny-whitmoyer-01-chkf/07met-affordingny-whitmoyer-01-chkf-articleLarge.jpg",
+      "timestamp": "2026-12-07T08:00:07.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-simulator-2026/scores-schedule-win-probabilities/",
+      "headline": "NFL 2026 schedule, weekly game projections and live scores",
+      "image": "https://static01.nyt.com/athletic/uploads/wp/2026/09/08165812/schedule-1024x576.jpg",
+      "timestamp": "2026-12-07T03:43:50.000Z"
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-simulator-2026/nfl-draft-projections-2027/",
+      "headline": "2027 NFL Draft: Projected order for all 32 teams",
+      "image": "https://static01.nyt.com/athletic/uploads/wp/2026/09/08165104/draft-1024x576.jpg",
+      "timestamp": "2026-12-07T03:40:57.000Z"
+    },
     {
       "publication": "The New York Times",
       "blueSkyHandle": "nytimes.com",
