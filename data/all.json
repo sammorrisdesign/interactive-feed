@@ -1,6 +1,92 @@
 {
-  "lastUpdated": "2026-12-07T14:38:17.433Z",
+  "lastUpdated": "2026-12-08T03:58:39.828Z",
   "articles": [
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/07/us/securing-american-greatness-2025-990.html",
+      "headline": "Read the Tax Filing From the Trump-Allied Nonprofit Securing American Greatness Inc.",
+      "image": "https://static01.nyt.com/images/2026/12/07/doc-doc02124220261207111815-2-promo/doc-doc02124220261207111815-2-promo-articleLarge.png",
+      "timestamp": "2026-12-07T23:36:07.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/07/espanol/terremoto-los-angeles.html",
+      "headline": "Mapa: un terremoto de magnitud 3,7 sacude Los Ángeles",
+      "image": "https://static01.nyt.com/images/2026/12/07/world/07wea-quake-tracker-north-pacific-ocean-nythajtf-v2-index/07wea-quake-tracker-north-pacific-ocean-nythajtf-v2-index-articleLarge-v15.jpg",
+      "timestamp": "2026-12-07T23:27:56.000Z"
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/07/us/earthquake-los-angeles.html",
+      "headline": "Map: 3.7-Magnitude Earthquake Shakes Los Angeles",
+      "image": "https://static01.nyt.com/images/2026/12/07/world/07wea-quake-tracker-north-pacific-ocean-nythajtf-v2-index/07wea-quake-tracker-north-pacific-ocean-nythajtf-v2-index-articleLarge-v16.jpg",
+      "timestamp": "2026-12-07T23:25:22.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/07/technology/teter-transcript.html",
+      "headline": "Read the Full Transcript",
+      "image": "https://static01.nyt.com/images/2026/12/07/doc-teter-tir-promo/doc-teter-tir-promo-articleLarge.png",
+      "timestamp": "2026-12-07T21:19:07.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/athletic/interactive/college-football-nil-spending-budgets-records-tracker/",
+      "headline": "How much do college football roster budgets matter? We’re tracking the results, game by game",
+      "image": "https://static01.nyt.com/athletic/uploads/wp/2026/11/07095937/cfb-budgets-record-promo-2-1024x683.png",
+      "timestamp": "2026-12-07T21:00:57.000Z"
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/07/magazine/actors-characters-process-tom-cruise-emily-blunt.html",
+      "headline": "The Year’s Best Actors as You’ve Never Seen Them Before",
+      "image": "https://static01.nyt.com/images/2026/12/13/magazine/13mag-portfolio-13/13mag-portfolio-13-articleLarge-v2.jpg",
+      "timestamp": "2026-12-07T20:49:07.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/07/magazine/best-performances-2026-movies.html",
+      "headline": "The Best, Nastiest, Twinkliest, Most Revealing Performances of the Year",
+      "image": "https://static01.nyt.com/images/2026/12/07/magazine/gp-mainpage-promostill/gp-mainpage-promostill-articleLarge.jpg",
+      "timestamp": "2026-12-07T20:47:58.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/07/us/earthquake-southern-california.html",
+      "headline": "Map: 3.1-Magnitude Earthquake Shakes Southern California",
+      "image": "https://static01.nyt.com/images/2026/12/07/world/07wea-quake-tracker-southern-california-nytg01nf-v2-index/07wea-quake-tracker-southern-california-nytg01nf-v2-index-articleLarge-v31.jpg",
+      "timestamp": "2026-12-07T20:13:04.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "Houston Chronicle",
+      "blueSkyHandle": "houstonchronicle.com",
+      "url": "https://www.houstonchronicle.com/projects/2026/i-10-freeway-elevation-project/",
+      "headline": "Houston drivers face years of I-10 closures. Here’s a timeline of impacts.",
+      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:k5wontugfwb4lv7nwonarkqw/bafkreidf424tkhz6spcg6aoi66o2nvp4apnnbdkplnpwxnpiihubm2xevi",
+      "timestamp": "2026-12-07T15:44:05.749Z"
+    },
+    {
+      "publication": "Die Zeit",
+      "blueSkyHandle": "zeit.de",
+      "url": "https://www.zeit.de/politik/ausland/2026-12/rechtsruck-europa-politik-rechte-parteien-wahl",
+      "headline": "Wo Europas extreme Rechte triumphiert – und wo sie scheitert",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/teaserbild-rechtsruck-europa/super__767x511__mobile__scale_2",
+      "timestamp": "2026-12-07T14:03:51.363Z"
+    },
     {
       "publication": "Houston Chronicle",
       "blueSkyHandle": "houstonchronicle.com",
