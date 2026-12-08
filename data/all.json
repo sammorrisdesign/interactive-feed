@@ -1,6 +1,75 @@
 {
-  "lastUpdated": "2026-12-08T03:58:39.828Z",
+  "lastUpdated": "2026-12-08T15:16:38.516Z",
   "articles": [
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/09/ai-generated-child-abuse-material-apps-australia-ntwnfb",
+      "headline": "‘Build a preteen’: how innocent photos of children are being turned into explicit sexual abuse material",
+      "image": "https://i.guim.co.uk/img/media/69563cb92306dbc085c602260f232eb1876a4ee1/1_0_3133_2507/master/3133.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=8f49f02b9745195de30e18e7a9334288",
+      "timestamp": "2026-12-08T14:00:42.000Z"
+    },
+    {
+      "publication": "Texas Tribune",
+      "blueSkyHandle": "texastribune.bsky.social",
+      "url": "https://www.texastribune.org/2026/12/08/texas-general-election-billion-dollars-us-senate-blue-wave/",
+      "headline": "About $1 billion was spent in Texas this election cycle. Here’s what else that money could have bought.",
+      "image": "https://i0.wp.com/www.texastribune.org/wp-content/uploads/2026/05/Paxton-Talarico-01.jpg?fit=2560%2C1707&ssl=1&quality=100&w=1200&h=630",
+      "timestamp": "2026-12-08T11:00:00.000Z"
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-14/",
+      "headline": "NFL Week 14 Power Rankings: You decide",
+      "image": "https://static01.nyt.com/athletic/uploads/wp/2026/11/10155807/NFL_PowerRankings_Promo-W14.png",
+      "timestamp": "2026-12-08T10:30:18.000Z"
+    },
+    {
+      "publication": "Tages-Anzeiger",
+      "url": "https://www.tagesanzeiger.ch/bundesratswahl-spricht-die-herkunft-fuer-aeschi-oder-chiesa-923908529988",
+      "headline": "Datenanalyse zur Bundesratswahl: Aeschi und Chiesa wollen in den Bundesrat – doch eigentlich wäre jemand anderes an der Reihe",
+      "timestamp": "2026-12-08T10:26:33.000Z"
+    },
+    {
+      "publication": "The Philadelphia Inquirer",
+      "blueSkyHandle": "inquirer.com",
+      "url": "https://inquirer.com/crime/inq2/philadelphia-homicide-detectives-investigation-technology-records-20261208.html",
+      "headline": "How controversial surveillance technology makes it harder to get away with murder in Philadelphia",
+      "image": "https://cloudfront-us-east-1.images.arcpublishing.com/pmn/BCKM7NG65NF43JQO3RDYJD55DM.png",
+      "timestamp": "2026-12-08T10:02:00.000Z"
+    },
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/tv-and-radio/ng-interactive/2026/dec/08/50-best-tv-shows-of-2026",
+      "headline": "The 50 best TV shows of 2026: 50-41",
+      "image": "https://i.guim.co.uk/img/media/6f1d9a047fc3cfff65696dc2f4bf15a417fe76ea/0_416_4000_3198/master/4000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=7225511575a80f78fb32c673cad9dcd7",
+      "timestamp": "2026-12-08T10:00:57.000Z"
+    },
+    {
+      "publication": "The Straits Times",
+      "url": "https://www.straitstimes.com/multimedia/photos/today-in-pictures-dec-8-2026",
+      "headline": "Today in Pictures, Dec 8, 2026",
+      "image": "https://cassette.sphdigital.com.sg/image/straitstimes/9dae4329120792e65e735e86b7ae99f4728467a53b8e756d762ff6d156a966e7?t=og",
+      "timestamp": "2026-12-08T07:34:41.000Z"
+    },
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/film/ng-interactive/2026/dec/07/50-best-uk-films-of-2026",
+      "headline": "The 50 best UK films of 2026",
+      "image": "https://i.guim.co.uk/img/media/1651e88eaf2016988a144a4007e24b532f5b1391/0_806_4000_3201/master/4000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=7cb535873ce952f4953ede7fc8204b25",
+      "timestamp": "2026-12-08T07:31:50.000Z"
+    },
+    {
+      "publication": "NZZ",
+      "blueSkyHandle": "nzz.ch",
+      "url": "https://www.nzz.ch/visuals/der-feldherr-mit-dem-rot-bemalten-gesicht-wie-kuenstliche-intelligenz-lernt-die-geschichte-neu-zu-sehen-ld.10073326",
+      "headline": "Der Feldherr mit dem rot bemalten Gesicht. Wie künstliche Intelligenz lernt, die Geschichte neu zu sehen",
+      "image": "https://img-msp-prod.nzz.ch/2026/11/27/0eb39ff7-bfca-4cce-b818-f32beb9bd93b.png?width=1200&height=675&fit=bounds&quality=75&auto=webp&crop=5056,2844,x0,y274&wmark=nzz",
+      "timestamp": "2026-12-08T05:00:00.000Z"
+    },
     {
       "publication": "The New York Times",
       "blueSkyHandle": "nytimes.com",

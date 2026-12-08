@@ -1,6 +1,30 @@
 {
-  "lastUpdated": "2026-12-07T14:38:10.341Z",
+  "lastUpdated": "2026-12-08T15:16:32.691Z",
   "articles": [
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/09/ai-generated-child-abuse-material-apps-australia-ntwnfb",
+      "headline": "‘Build a preteen’: how innocent photos of children are being turned into explicit sexual abuse material",
+      "image": "https://i.guim.co.uk/img/media/69563cb92306dbc085c602260f232eb1876a4ee1/1_0_3133_2507/master/3133.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=8f49f02b9745195de30e18e7a9334288",
+      "timestamp": "2026-12-08T14:00:42.000Z"
+    },
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/tv-and-radio/ng-interactive/2026/dec/08/50-best-tv-shows-of-2026",
+      "headline": "The 50 best TV shows of 2026: 50-41",
+      "image": "https://i.guim.co.uk/img/media/6f1d9a047fc3cfff65696dc2f4bf15a417fe76ea/0_416_4000_3198/master/4000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=7225511575a80f78fb32c673cad9dcd7",
+      "timestamp": "2026-12-08T10:00:57.000Z"
+    },
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/film/ng-interactive/2026/dec/07/50-best-uk-films-of-2026",
+      "headline": "The 50 best UK films of 2026",
+      "image": "https://i.guim.co.uk/img/media/1651e88eaf2016988a144a4007e24b532f5b1391/0_806_4000_3201/master/4000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=7cb535873ce952f4953ede7fc8204b25",
+      "timestamp": "2026-12-08T07:31:50.000Z"
+    },
     {
       "publication": "The Guardian",
       "blueSkyHandle": "theguardian.com",

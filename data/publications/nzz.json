@@ -1,6 +1,14 @@
 {
-  "lastUpdated": "2026-12-07T14:38:09.518Z",
+  "lastUpdated": "2026-12-08T15:16:28.420Z",
   "articles": [
+    {
+      "publication": "NZZ",
+      "blueSkyHandle": "nzz.ch",
+      "url": "https://www.nzz.ch/visuals/der-feldherr-mit-dem-rot-bemalten-gesicht-wie-kuenstliche-intelligenz-lernt-die-geschichte-neu-zu-sehen-ld.10073326",
+      "headline": "Der Feldherr mit dem rot bemalten Gesicht. Wie künstliche Intelligenz lernt, die Geschichte neu zu sehen",
+      "image": "https://img-msp-prod.nzz.ch/2026/11/27/0eb39ff7-bfca-4cce-b818-f32beb9bd93b.png?width=1200&height=675&fit=bounds&quality=75&auto=webp&crop=5056,2844,x0,y274&wmark=nzz",
+      "timestamp": "2026-12-08T05:00:00.000Z"
+    },
     {
       "publication": "NZZ",
       "blueSkyHandle": "nzz.ch",
