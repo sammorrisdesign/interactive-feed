@@ -1,6 +1,51 @@
 {
-  "lastUpdated": "2026-12-09T01:23:34.587Z",
+  "lastUpdated": "2026-12-09T13:13:22.642Z",
   "articles": [
+    {
+      "publication": "Die Zeit",
+      "blueSkyHandle": "zeit.de",
+      "url": "https://www.zeit.de/gesundheit/2026-12/organspende-warteliste-transplantation-gesetz-widerspruchsloesung",
+      "headline": "Sie hoffen auf ein neues Organ. Und dass sie die Warteliste überleben",
+      "image": "https://img.zeit.de/gesundheit/2026-12/organspende-warteliste-transplantation-gesetz-widerspruchsloesun-teaserbild/super__767x511__mobile__scale_2",
+      "timestamp": "2026-12-09T11:31:24.890Z"
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/athletic/interactive/womens-world-cup-2027-draw-group-stage-simulator/",
+      "headline": "How tough might your country’s draw be in the 2027 Women’s World Cup? Explore all the possibilities",
+      "image": "https://static01.nyt.com/athletic/uploads/wp/2026/12/08153713/WWC-Simulator.png",
+      "timestamp": "2026-12-09T10:00:19.000Z"
+    },
+    {
+      "publication": "The Straits Times",
+      "url": "https://www.straitstimes.com/multimedia/photos/today-in-pictures-dec-9-2026",
+      "headline": "Today in Pictures, Dec 9, 2026",
+      "image": "https://cassette.sphdigital.com.sg/image/straitstimes/6b64127f0f4645f163032b29bd22a09b797000725aceb7370d2c8ee7feb9795c?t=og",
+      "timestamp": "2026-12-09T08:01:10.000Z"
+    },
+    {
+      "publication": "CNA",
+      "url": "https://www.channelnewsasia.com/interactive/nurses-beyond-borders/%2E",
+      "headline": "Nurses beyond borders",
+      "image": "https://dam.mediacorp.sg/image/upload/s--yk9gJn8h--/c_fill,g_center,h_598,w_747/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/09/nurses-beyond-borders-article-shell.jpg?itok=ArLa_7tH",
+      "timestamp": "2026-12-09T06:15:28.000Z"
+    },
+    {
+      "publication": "Die Zeit",
+      "blueSkyHandle": "zeit.de",
+      "url": "https://www.zeit.de/politik/deutschland/2026-12/afd-sachsen-anhalt-kabinett-minister-landesregierung",
+      "headline": "Sie haben jetzt die Macht – das ist das Kabinett von Ulrich Siegmund",
+      "image": "https://img.zeit.de/politik/deutschland/2026-12/afd-sachsen-anhalt-kabinett-minister-landesregierung-bild-10/super__767x511__mobile__scale_2",
+      "timestamp": "2026-12-09T05:24:27.147Z"
+    },
+    {
+      "publication": "FT",
+      "blueSkyHandle": "data.ft.com",
+      "url": "https://ig.ft.com/south-china-sea/",
+      "headline": "Beijing’s bid to control the South China Sea without war",
+      "timestamp": "2026-12-09T05:00:06.000Z"
+    },
     {
       "publication": "CNA",
       "url": "https://www.channelnewsasia.com/interactive/singapore-southeast-asia-seafood-microplastics/%2E",
