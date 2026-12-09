@@ -1,6 +1,45 @@
 {
-  "lastUpdated": "2026-12-08T15:16:38.516Z",
+  "lastUpdated": "2026-12-09T01:23:34.587Z",
   "articles": [
+    {
+      "publication": "CNA",
+      "url": "https://www.channelnewsasia.com/interactive/singapore-southeast-asia-seafood-microplastics/%2E",
+      "headline": "We detected microplastics in our seafood tests. But here’s the catch",
+      "image": "https://dam.mediacorp.sg/image/upload/s--L4V8oVFC--/c_fill,g_center,h_598,w_747/f_auto,q_auto/v1/mediacorp/cna/image/2026/11/16/seafood-microplastic-article-shell.png?itok=VPROjj9P",
+      "timestamp": "2026-12-08T22:00:00.000Z"
+    },
+    {
+      "publication": "Houston Chronicle",
+      "blueSkyHandle": "houstonchronicle.com",
+      "url": "https://www.houstonchronicle.com/projects/2026/homeless-migration/",
+      "headline": "Houston’s homeless count is down. Why are 311 calls and police citations rising?",
+      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:k5wontugfwb4lv7nwonarkqw/bafkreih66gmhvrfsxyd6msamnvcg24vtg32cad5k7bfwgylsrx27aa357a",
+      "timestamp": "2026-12-08T21:22:37.703Z"
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/08/style/charity-lawson-wedding-dotun-olubeko.html",
+      "headline": "Charity Lawson’s Wedding Style",
+      "image": "https://static01.nyt.com/images/2026/12/08/fashion/st-lawson-promo/st-lawson-promo-articleLarge.jpg",
+      "timestamp": "2026-12-08T21:17:02.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "Tages-Anzeiger",
+      "url": "https://www.tagesanzeiger.ch/schweiz-1-5-millionen-personen-leben-in-einzelhaushalten-914754813823",
+      "headline": "Interaktive Karte: Die Solo-Schweiz: In diesen Gemeinden leben besonders viele Menschen alleine",
+      "timestamp": "2026-12-08T20:46:44.000Z"
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/08/climate/spacex-ai-data-center-memphis-pollution.html",
+      "headline": "Pollution Surged at Elon Musk’s Giant Data Center, Satellite Data Shows",
+      "image": "https://static01.nyt.com/images/2026/12/07/multimedia/2026-12-01-colossus-nox-index/2026-12-01-colossus-nox-index-articleLarge-v3.jpg",
+      "timestamp": "2026-12-08T20:05:51.000Z",
+      "isTemplated": false
+    },
     {
       "publication": "The Guardian",
       "blueSkyHandle": "theguardian.com",
@@ -268,6 +307,14 @@
       "headline": "NHL 2026-27: Schedule, game projections and scores",
       "image": "https://static01.nyt.com/athletic/uploads/wp/2026/11/16075137/slack-imgs-1024x683.jpg",
       "timestamp": "2026-12-06T10:54:43.000Z"
+    },
+    {
+      "publication": "Die Zeit",
+      "blueSkyHandle": "zeit.de",
+      "url": "https://www.zeit.de/feuilleton/2026-12/zustand-buehnenhaeuser-sanierungsbedarf-theater-deutschland-kosten",
+      "headline": "Wie kaputt ist Ihr Theater?",
+      "image": "https://img.zeit.de/feuilleton/2026-12/sanierungsbedarf-theater-buehnen-deutschland-kosten-bild/super__767x511__mobile__scale_2",
+      "timestamp": "2026-12-06T08:55:00.312Z"
     },
     {
       "publication": "NZZ",

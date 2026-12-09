@@ -1,6 +1,24 @@
 {
-  "lastUpdated": "2026-12-08T15:16:32.735Z",
+  "lastUpdated": "2026-12-09T01:23:28.482Z",
   "articles": [
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/08/style/charity-lawson-wedding-dotun-olubeko.html",
+      "headline": "Charity Lawson’s Wedding Style",
+      "image": "https://static01.nyt.com/images/2026/12/08/fashion/st-lawson-promo/st-lawson-promo-articleLarge.jpg",
+      "timestamp": "2026-12-08T21:17:02.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/08/climate/spacex-ai-data-center-memphis-pollution.html",
+      "headline": "Pollution Surged at Elon Musk’s Giant Data Center, Satellite Data Shows",
+      "image": "https://static01.nyt.com/images/2026/12/07/multimedia/2026-12-01-colossus-nox-index/2026-12-01-colossus-nox-index-articleLarge-v3.jpg",
+      "timestamp": "2026-12-08T20:05:51.000Z",
+      "isTemplated": false
+    },
     {
       "publication": "The New York Times",
       "blueSkyHandle": "nytimes.com",
