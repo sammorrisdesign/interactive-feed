@@ -1,6 +1,14 @@
 {
-  "lastUpdated": "2026-12-08T15:16:32.691Z",
+  "lastUpdated": "2026-12-10T04:24:15.266Z",
   "articles": [
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/film/ng-interactive/2026/dec/07/50-best-movies-of-2026-in-the-us",
+      "headline": "The 50 best movies of 2026 in the US",
+      "image": "https://i.guim.co.uk/img/media/4020a14835f926d42f180b87b4797348cb95a9a0/0_701_4000_3201/master/4000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=775121c1ff23e6105001aa87046021b6",
+      "timestamp": "2026-12-09T12:00:20.000Z"
+    },
     {
       "publication": "The Guardian",
       "blueSkyHandle": "theguardian.com",

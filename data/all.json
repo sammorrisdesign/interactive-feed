@@ -1,6 +1,72 @@
 {
-  "lastUpdated": "2026-12-09T13:13:22.642Z",
+  "lastUpdated": "2026-12-10T04:24:23.289Z",
   "articles": [
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/09/arts/culture-quiz-times-critics.html",
+      "headline": "Pans and Raves: A Culture Quiz",
+      "image": "https://static01.nyt.com/images/2026/12/17/arts/175-critics-quiz-promo/175-critics-quiz-promo-articleLarge.png",
+      "timestamp": "2026-12-10T03:18:04.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "South China Morning Post",
+      "url": "https://multimedia.scmp.com/infographics/news/asia/article/3377164/jakarta_great_wall/",
+      "headline": "The great wall of Jakarta",
+      "image": "https://multimedia.scmp.com/infographics/news/world/article/3372720/jakarta_great_wall/assets/images/cover.jpg",
+      "timestamp": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
+      "headline": "A Titanic Story, a Tight Deadline: What Breaking News Looked Like in 1912",
+      "image": "https://static01.nyt.com/images/2026/12/10/world/titanic-sinking-news-coverage-1912-1796853617535/titanic-sinking-news-coverage-1912-1796853617535-articleLarge.jpg",
+      "timestamp": "2026-12-09T21:20:55.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The Philadelphia Inquirer",
+      "blueSkyHandle": "inquirer.com",
+      "url": "https://inquirer.com/arts/books/inq2/free-library-most-borrowed-books-games-fiction-2026-20261209.html",
+      "headline": "Can you guess the Free Library’s most frequently borrowed books in 2026?",
+      "image": "https://cloudfront-us-east-1.images.arcpublishing.com/pmn/2OB65TN54FEL7ADLC5O6UU6ASM.jpg",
+      "timestamp": "2026-12-09T17:00:00.000Z"
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/09/us/san-francisco-earthquake-tracker.html",
+      "headline": "Map: 3.4-Magnitude Earthquake Shakes the San Francisco Bay Area",
+      "image": "https://static01.nyt.com/images/2026/12/09/world/09wea-quake-tracker-north-pacific-ocean-nyt9gw17-v2-index/09wea-quake-tracker-north-pacific-ocean-nyt9gw17-v2-index-articleLarge-v30.jpg",
+      "timestamp": "2026-12-09T16:18:39.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "Die Zeit",
+      "blueSkyHandle": "zeit.de",
+      "url": "https://www.zeit.de/bildung/2026-12/kinderbuecher-vorlesen-eltern-geschichten",
+      "headline": "Diese Bücher werden Ihre Kinder lieben",
+      "image": "https://img.zeit.de/bildung/2026-12/kinderbuecher-vorlesen-eltern-geschichten-buecherregal/super__767x511__mobile__scale_2",
+      "timestamp": "2026-12-09T16:13:22.326Z"
+    },
+    {
+      "publication": "Houston Chronicle",
+      "blueSkyHandle": "houstonchronicle.com",
+      "url": "https://www.houstonchronicle.com/projects/2026/harris-county-cancer-data-maps/",
+      "headline": "Harris County hid 70% of neighborhood cancer data. We mapped the gaps.",
+      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:k5wontugfwb4lv7nwonarkqw/bafkreibbxss3ismbzkxzvmlnlskvcduggqhh6vizuhkcswuv54c2xwepvi",
+      "timestamp": "2026-12-09T14:00:52.224Z"
+    },
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/film/ng-interactive/2026/dec/07/50-best-movies-of-2026-in-the-us",
+      "headline": "The 50 best movies of 2026 in the US",
+      "image": "https://i.guim.co.uk/img/media/4020a14835f926d42f180b87b4797348cb95a9a0/0_701_4000_3201/master/4000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=775121c1ff23e6105001aa87046021b6",
+      "timestamp": "2026-12-09T12:00:20.000Z"
+    },
     {
       "publication": "Die Zeit",
       "blueSkyHandle": "zeit.de",
