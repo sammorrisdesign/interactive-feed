@@ -1,6 +1,14 @@
 {
-  "lastUpdated": "2026-12-06T22:26:04.224Z",
+  "lastUpdated": "2026-12-10T19:59:41.297Z",
   "articles": [
+    {
+      "publication": "ABC Australia",
+      "blueSkyHandle": "news.abc.net.au",
+      "url": "https://www.abc.net.au/news/2026-12-11/data-breaches-your-identity-interactive/107483892",
+      "headline": "See how much of your personal information is available online",
+      "image": "https://live-production.wcms.abc-cdn.net.au/d603479c85b8f774aa0a5a56dde7d3e8?impolicy=wcms_crop_resize&cropH=627&cropW=836&xPos=63&yPos=0&width=862&height=647",
+      "timestamp": null
+    },
     {
       "publication": "ABC Australia",
       "blueSkyHandle": "news.abc.net.au",

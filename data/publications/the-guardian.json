@@ -1,6 +1,30 @@
 {
-  "lastUpdated": "2026-12-10T04:24:15.266Z",
+  "lastUpdated": "2026-12-10T19:59:46.989Z",
   "articles": [
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/09/pistachio-trees-struggling-california",
+      "headline": "This nut could survive anything. Why are its crops coming up empty in California?",
+      "image": "https://i.guim.co.uk/img/media/db5449412f287b800dbe4073e32a9f5dad9a1ad7/86_962_2203_1761/master/2203.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=182ee2d8a25c35ae09af2a7afe722d7c",
+      "timestamp": "2026-12-10T15:00:31.000Z"
+    },
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/artanddesign/ng-interactive/2026/dec/11/ngv-triennial-2026-melbournes-blockbuster-show-is-a-packed-and-playful-choose-your-own-adventure",
+      "headline": "NGV Triennial 2026: Melbourne’s blockbuster show is a packed and playful choose-your-own-adventure",
+      "image": "https://i.guim.co.uk/img/media/76ea14f4749903f0c79da29d6a2930a4be265fab/94_0_2812_2250/master/2812.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=0b26f25d00dba574856a449d4b6fc51e",
+      "timestamp": "2026-12-10T14:00:29.000Z"
+    },
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/wellness/ng-interactive/2026/dec/10/supplements-climate-crisis",
+      "headline": "We diet and exercise to live longer. The biggest threat to our lifespans gets much less attention",
+      "image": "https://i.guim.co.uk/img/media/b4b452ca5f37fc604210f978291991570bf99758/0_3_1686_1348/master/1686.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=63b749a198936f106bca0ec04f53de49",
+      "timestamp": "2026-12-10T12:00:28.000Z"
+    },
     {
       "publication": "The Guardian",
       "blueSkyHandle": "theguardian.com",

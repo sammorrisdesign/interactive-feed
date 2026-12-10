@@ -1,6 +1,85 @@
 {
-  "lastUpdated": "2026-12-10T04:24:23.289Z",
+  "lastUpdated": "2026-12-10T19:59:56.679Z",
   "articles": [
+    {
+      "publication": "The Washington Post",
+      "blueSkyHandle": "washingtonpost.com",
+      "url": "https://www.washingtonpost.com/politics/interactive/2026/12/10/here-what-2000-americans-said-new-congress-should-prioritize/",
+      "headline": "We polled 2,000 Americans on the new Congress. Here’s what they want to see.",
+      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:k5nskatzhyxersjilvtnz4lh/bafkreif7iidbutq2y3ijcgjrs5k2nn7m42w6uwfp5ynmrgvqoyaxyeahe4",
+      "timestamp": "2026-12-10T16:00:35.983Z"
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/10/weather/kaani-map-path-tracker.html",
+      "headline": "Tracking Tropical Cyclone Kaani",
+      "image": "https://static01.nyt.com/images/2026/12/08/weather/six-map-path-tracker-index/six-map-path-tracker-index-articleLarge-v12.jpg",
+      "timestamp": "2026-12-10T15:48:20.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/10/nyregion/mangione-state-decision-document.html",
+      "headline": "Read the Ruling From Justice Gregory Carro",
+      "image": "https://static01.nyt.com/images/2026/12/10/doc-mangione-state-decision-promo/doc-mangione-state-decision-promo-articleLarge.png",
+      "timestamp": "2026-12-10T15:37:23.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/09/pistachio-trees-struggling-california",
+      "headline": "This nut could survive anything. Why are its crops coming up empty in California?",
+      "image": "https://i.guim.co.uk/img/media/db5449412f287b800dbe4073e32a9f5dad9a1ad7/86_962_2203_1761/master/2203.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=182ee2d8a25c35ae09af2a7afe722d7c",
+      "timestamp": "2026-12-10T15:00:31.000Z"
+    },
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/artanddesign/ng-interactive/2026/dec/11/ngv-triennial-2026-melbournes-blockbuster-show-is-a-packed-and-playful-choose-your-own-adventure",
+      "headline": "NGV Triennial 2026: Melbourne’s blockbuster show is a packed and playful choose-your-own-adventure",
+      "image": "https://i.guim.co.uk/img/media/76ea14f4749903f0c79da29d6a2930a4be265fab/94_0_2812_2250/master/2812.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=0b26f25d00dba574856a449d4b6fc51e",
+      "timestamp": "2026-12-10T14:00:29.000Z"
+    },
+    {
+      "publication": "SRF",
+      "url": "https://www.srf.ch/wissen/klimawandel/windkraft-mit-potenzial-albert-roesti-die-winterstromluecke-und-der-wind",
+      "headline": "Windkraft mit Potenzial – Albert Rösti, die Winterstromlücke – und der Wind",
+      "image": "https://www.srf.ch/static/cms/images/branded_srf/3145f7.jpg",
+      "timestamp": "2026-12-10T13:26:38.000Z"
+    },
+    {
+      "publication": "Tages-Anzeiger",
+      "url": "https://www.tagesanzeiger.ch/bundesratswahl-tessiner-marco-chiesa-gewinnt-souveraen-759980631092",
+      "headline": "Glosse zur Bundesratswahl: «Sind eigentlich alle Tessiner faul?»: Was jetzt im Bundesrats-Chat los ist",
+      "timestamp": "2026-12-10T12:16:20.000Z"
+    },
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/wellness/ng-interactive/2026/dec/10/supplements-climate-crisis",
+      "headline": "We diet and exercise to live longer. The biggest threat to our lifespans gets much less attention",
+      "image": "https://i.guim.co.uk/img/media/b4b452ca5f37fc604210f978291991570bf99758/0_3_1686_1348/master/1686.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=63b749a198936f106bca0ec04f53de49",
+      "timestamp": "2026-12-10T12:00:28.000Z"
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/10/travel/things-to-do-st-kitts.html",
+      "headline": "36 Hours on St. Kitts",
+      "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10trav-things-to-do-st.kitts-hctv/10trav-things-to-do-st.kitts-hctv-articleLarge.jpg",
+      "timestamp": "2026-12-10T10:04:29.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The Straits Times",
+      "url": "https://www.straitstimes.com/multimedia/photos/today-in-pictures-dec-10-2026",
+      "headline": "Today in Pictures, Dec 10, 2026",
+      "image": "https://cassette.sphdigital.com.sg/image/straitstimes/d1bb024572ed5653f5da1205214797abf0acab632665a4da9d1fbb021826e288?t=og",
+      "timestamp": "2026-12-10T09:17:39.000Z"
+    },
     {
       "publication": "The New York Times",
       "blueSkyHandle": "nytimes.com",
@@ -188960,6 +189039,14 @@
       "twitterHandle": "SCMPgraphics",
       "url": "https://www.scmp.com/infographics/article/1287739/slice-profit",
       "timestamp": "2011-01-13T16:00:00.000Z"
+    },
+    {
+      "publication": "ABC Australia",
+      "blueSkyHandle": "news.abc.net.au",
+      "url": "https://www.abc.net.au/news/2026-12-11/data-breaches-your-identity-interactive/107483892",
+      "headline": "See how much of your personal information is available online",
+      "image": "https://live-production.wcms.abc-cdn.net.au/d603479c85b8f774aa0a5a56dde7d3e8?impolicy=wcms_crop_resize&cropH=627&cropW=836&xPos=63&yPos=0&width=862&height=647",
+      "timestamp": null
     },
     {
       "publication": "ABC Australia",
