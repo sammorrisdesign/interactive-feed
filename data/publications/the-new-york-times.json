@@ -1,6 +1,23 @@
 {
-  "lastUpdated": "2026-12-10T19:59:47.027Z",
+  "lastUpdated": "2026-12-11T10:03:52.902Z",
   "articles": [
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/11/us/politics/democrats-2026-elections-florida-texas.html",
+      "headline": "How Florida Withstood the Democratic Tide",
+      "image": "https://static01.nyt.com/images/2026/12/04/multimedia/2026-11-10-florida-texas-index/2026-11-10-florida-texas-index-articleLarge-v5.jpg",
+      "timestamp": "2026-12-11T10:01:29.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/athletic/interactive/womens-world-cup-2027-draw-group-stage-live-results/",
+      "headline": "2027 Women’s World Cup group stage draw results: Full look, schedules of all 8 groups",
+      "image": "https://static01.nyt.com/athletic/uploads/wp/2026/12/10181014/GettyImages-2309222675-1024x683.jpg",
+      "timestamp": "2026-12-11T10:00:38.000Z"
+    },
     {
       "publication": "The New York Times",
       "blueSkyHandle": "nytimes.com",
