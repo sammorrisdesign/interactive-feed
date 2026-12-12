@@ -1,6 +1,47 @@
 {
-  "lastUpdated": "2026-12-12T03:35:10.888Z",
+  "lastUpdated": "2026-12-12T19:14:47.838Z",
   "articles": [
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/fashion/ng-interactive/2026/dec/13/your-whole-body-finished-pain-free-while-you-sleep-inside-balis-anaesthesia-tattoo-tourism-boom",
+      "headline": "‘Your whole body, finished pain-free while you sleep’: inside Bali’s anaesthesia tattoo tourism boom",
+      "image": "https://i.guim.co.uk/img/media/4e6ab50230e45988f7a09a870b2e1a6f5d245a04/667_0_3333_2668/master/3333.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=280ea209cd38baa488ce1832f03bbab9",
+      "timestamp": "2026-12-12T19:00:43.000Z"
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/12/us/elections/results-louisiana-house-runoffs.html",
+      "headline": "Louisiana Runoff Election Results",
+      "image": "https://static01.nyt.com/images/2026/12/11/multimedia/eln-PRE-2026-12-12-state-la-baa6a1/eln-PRE-2026-12-12-state-la-baa6a1-articleLarge.jpg",
+      "timestamp": "2026-12-12T14:13:07.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/12/democrats-presidential-run-2028",
+      "headline": "Which Democrats might run for president in 2028?",
+      "image": "https://i.guim.co.uk/img/media/7c337eb536f07f6ba57e3590a661089913590ac0/0_0_1931_1546/master/1931.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2ab4f87b9ac8a6e3769a3a563b1e62eb",
+      "timestamp": "2026-12-12T14:00:36.000Z"
+    },
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/travel/ng-interactive/2026/dec/12/grand-hotels-great-winter-deals-uk-france-spain-italy-portugal",
+      "headline": "15 grand hotels with great winter deals in the UK, France, Spain, Italy and Portugal",
+      "image": "https://i.guim.co.uk/img/media/1f803ae578b272c58fa110097014b0d14a7dd2fe/315_0_4800_3840/master/4800.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=0ecf8e725ab527b23d0e079e5dfca71d",
+      "timestamp": "2026-12-12T07:00:31.000Z"
+    },
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/film/ng-interactive/2026/dec/12/hit-or-miss-guardian-film-critics-on-this-weeks-uk-cinema-releases",
+      "headline": "Hit or miss? Guardian film critics on this week’s UK cinema releases",
+      "image": "https://i.guim.co.uk/img/media/393bf27aff8d5ca56d5bee9405bc96c5c1b44661/0_108_1080_864/master/1080.png?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=6026e3072889a35919d928c500250013",
+      "timestamp": "2026-12-12T06:00:31.000Z"
+    },
     {
       "publication": "The Washington Post",
       "blueSkyHandle": "washingtonpost.com",

@@ -1,6 +1,15 @@
 {
-  "lastUpdated": "2026-12-12T03:35:04.721Z",
+  "lastUpdated": "2026-12-12T19:14:45.064Z",
   "articles": [
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/12/us/elections/results-louisiana-house-runoffs.html",
+      "headline": "Louisiana Runoff Election Results",
+      "image": "https://static01.nyt.com/images/2026/12/11/multimedia/eln-PRE-2026-12-12-state-la-baa6a1/eln-PRE-2026-12-12-state-la-baa6a1-articleLarge.jpg",
+      "timestamp": "2026-12-12T14:13:07.000Z",
+      "isTemplated": false
+    },
     {
       "publication": "The New York Times",
       "blueSkyHandle": "nytimes.com",
