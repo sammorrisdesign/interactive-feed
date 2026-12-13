@@ -1,6 +1,14 @@
 {
-  "lastUpdated": "2026-12-13T08:03:40.761Z",
+  "lastUpdated": "2026-12-13T23:59:32.906Z",
   "articles": [
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/13/republicans-presidential-run-2028",
+      "headline": "Which Republicans might run for president in 2028?",
+      "image": "https://i.guim.co.uk/img/media/5b848c0b3c660f8379a71f8d69caa09731fd5a4a/0_0_1931_1546/master/1931.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2b2c66a441cb12df88a8cd9caf042be1",
+      "timestamp": "2026-12-13T11:00:03.000Z"
+    },
     {
       "publication": "The Guardian",
       "blueSkyHandle": "theguardian.com",

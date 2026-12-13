@@ -1,6 +1,46 @@
 {
-  "lastUpdated": "2026-12-13T08:03:42.231Z",
+  "lastUpdated": "2026-12-13T23:59:43.203Z",
   "articles": [
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/13/well/dental-health-care-costs.html",
+      "headline": "Americans Can’t Afford Their Dental Care",
+      "image": "https://static01.nyt.com/images/2026/11/03/multimedia/comom-lphj/comom-lphj-articleLarge-v3.jpg",
+      "timestamp": "2026-12-13T23:13:35.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "Tages-Anzeiger",
+      "url": "https://www.tagesanzeiger.ch/berufslehre-schweiz-quoten-der-auslaendischen-lernenden-189964077375",
+      "headline": "Interaktives Tool zur Berufsbildung: Deutsche, Eritreerinnen, Schweizer: So gross sind die Unterschiede in der Berufslehre",
+      "timestamp": "2026-12-13T20:57:47.000Z"
+    },
+    {
+      "publication": "NZZ",
+      "blueSkyHandle": "nzz.ch",
+      "url": "https://www.nzz.ch/visuals/einer-von-580-000-das-kurze-kriegsleben-des-russischen-soldaten-oleg-ld.10081240",
+      "headline": "Einer von 580 000: Das kurze Kriegsleben des russischen Soldaten Oleg",
+      "image": "https://img-msp-prod.nzz.ch/2026/12/11/88ccacb9-b68d-406f-b07f-5bfb9c862294.png?width=1200&height=675&fit=bounds&quality=75&auto=webp&crop=1920,1080,x0,y0&wmark=nzz",
+      "timestamp": "2026-12-13T16:59:01.000Z"
+    },
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/13/republicans-presidential-run-2028",
+      "headline": "Which Republicans might run for president in 2028?",
+      "image": "https://i.guim.co.uk/img/media/5b848c0b3c660f8379a71f8d69caa09731fd5a4a/0_0_1931_1546/master/1931.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2b2c66a441cb12df88a8cd9caf042be1",
+      "timestamp": "2026-12-13T11:00:03.000Z"
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/13/world/africa/ebola-eastern-congo-challenges.html",
+      "headline": "We Know How to Stop Ebola. Why Can’t We Stop It Here?",
+      "image": "https://static01.nyt.com/images/2026/12/11/multimedia/2026-11-16-ebola-challenges-index/2026-11-16-ebola-challenges-index-articleLarge-v2.jpg",
+      "timestamp": "2026-12-13T10:00:53.000Z",
+      "isTemplated": false
+    },
     {
       "publication": "The Guardian",
       "blueSkyHandle": "theguardian.com",
@@ -8,6 +48,13 @@
       "headline": "‘I shielded her with my love in the midst of terror’: a horrifying eight minutes at Bondi beach changed Australia for ever",
       "image": "https://i.guim.co.uk/img/media/9def499df766db1fa0e63367ac73ef6bd2dd1c93/0_0_5115_4092/master/5115.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=76d6f93a77a8ed67414c494284616675",
       "timestamp": "2026-12-13T06:00:03.000Z"
+    },
+    {
+      "publication": "San Francisco Chronicle",
+      "blueSkyHandle": "sfchronicle.com",
+      "url": "https://www.sfchronicle.com/projects/2026/grandmother-adoption-fentanyl-addiction/",
+      "image": "https://s.hdnux.com/photos/0/0/0/0/31464730/1/rawImage.jpg",
+      "timestamp": "2026-12-12T20:21:12.000Z"
     },
     {
       "publication": "The New York Times",
@@ -44,6 +91,14 @@
       "timestamp": "2026-12-12T14:00:36.000Z"
     },
     {
+      "publication": "Die Zeit",
+      "blueSkyHandle": "zeit.de",
+      "url": "https://www.zeit.de/politik/deutschland/2026-12/cdu-abgeordnete-sachsen-anhalt-abstimmung-ulrich-siegmund",
+      "headline": "Die mysteriösen Fünf",
+      "image": "https://img.zeit.de/politik/deutschland/2026-12/cdu-abgeordnete-sachsen-anhalt-abstimmung-ulrich-siegmund-bild/super__767x511__mobile__scale_2",
+      "timestamp": "2026-12-12T13:03:26.087Z"
+    },
+    {
       "publication": "The Guardian",
       "blueSkyHandle": "theguardian.com",
       "url": "https://www.theguardian.com/travel/ng-interactive/2026/dec/12/grand-hotels-great-winter-deals-uk-france-spain-italy-portugal",
@@ -76,6 +131,13 @@
       "timestamp": "2026-12-11T23:00:11.654Z"
     },
     {
+      "publication": "San Francisco Chronicle",
+      "blueSkyHandle": "sfchronicle.com",
+      "url": "https://www.sfchronicle.com/projects/2026/news-quiz-december-11/",
+      "image": "https://s.hdnux.com/photos/0/0/0/0/15930203/1/rawImage.jpg",
+      "timestamp": "2026-12-11T17:52:12.000Z"
+    },
+    {
       "publication": "The New York Times",
       "blueSkyHandle": "nytimes.com",
       "url": "https://www.nytimes.com/interactive/2026/12/11/upshot/flashback.html",
@@ -94,6 +156,13 @@
       "isTemplated": false
     },
     {
+      "publication": "San Francisco Chronicle",
+      "blueSkyHandle": "sfchronicle.com",
+      "url": "https://www.sfchronicle.com/projects/guide/bay-area-downtown-day-trip/",
+      "image": "https://s.hdnux.com/photos/0/0/0/0/27457069/1/rawImage.jpg",
+      "timestamp": "2026-12-11T16:54:48.000Z"
+    },
+    {
       "publication": "The New York Times",
       "blueSkyHandle": "nytimes.com",
       "url": "https://www.nytimes.com/interactive/2026/12/11/well/weights-treadmills-fitness-history.html",
@@ -109,6 +178,21 @@
       "headline": "‘We can’t hide’: survivors of the Bondi terror attack on a year of grief, pain – and hope",
       "image": "https://i.guim.co.uk/img/media/02b0fa9caec59b8297c7c1a8e9183d740c26fb70/923_0_6827_5464/master/6827.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=a585d8f6bc1d8b8d38334dc3b6b0d534",
       "timestamp": "2026-12-11T14:00:08.000Z"
+    },
+    {
+      "publication": "Die Zeit",
+      "blueSkyHandle": "zeit.de",
+      "url": "https://www.zeit.de/politik/deutschland/2026-12/afd-landtagswahlen-umfragen-rechtsruck-bundeslaender",
+      "headline": "So weit reicht der Rechtsruck in Deutschland",
+      "image": "https://img.zeit.de/politik/deutschland/2026-12/teaser-rechtsruck-deutschland-bild/super__767x511__mobile__scale_2",
+      "timestamp": "2026-12-11T12:52:14.075Z"
+    },
+    {
+      "publication": "San Francisco Chronicle",
+      "blueSkyHandle": "sfchronicle.com",
+      "url": "https://www.sfchronicle.com/projects/2026/front-page-covers-quiz-december-11/",
+      "image": "https://s.hdnux.com/photos/0/0/0/0/27145965/1/rawImage.jpg",
+      "timestamp": "2026-12-11T12:04:20.000Z"
     },
     {
       "publication": "The New York Times",
@@ -156,6 +240,24 @@
       "headline": "See how much more holiday travel could cost you this year",
       "image": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/UZCM2XCEPRHX5FKARZ4LGCIDS4.jpg&w=300",
       "timestamp": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "publication": "San Francisco Chronicle",
+      "blueSkyHandle": "sfchronicle.com",
+      "url": "https://www.sfchronicle.com/projects/sfc-parks-maintenance-2026/authorization-code/callback/",
+      "timestamp": "2026-12-10T22:42:39.000Z"
+    },
+    {
+      "publication": "San Francisco Chronicle",
+      "blueSkyHandle": "sfchronicle.com",
+      "url": "https://www.sfchronicle.com/projects/sfc-parks-maintenance-2026/_gatsby/slices/",
+      "timestamp": "2026-12-10T22:42:39.000Z"
+    },
+    {
+      "publication": "San Francisco Chronicle",
+      "blueSkyHandle": "sfchronicle.com",
+      "url": "https://www.sfchronicle.com/projects/sfc-parks-maintenance-2026/404/",
+      "timestamp": "2026-12-10T22:42:39.000Z"
     },
     {
       "publication": "The Straits Times",

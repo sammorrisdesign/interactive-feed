@@ -1,6 +1,22 @@
 {
-  "lastUpdated": "2026-12-10T04:24:14.888Z",
+  "lastUpdated": "2026-12-13T23:59:27.162Z",
   "articles": [
+    {
+      "publication": "Die Zeit",
+      "blueSkyHandle": "zeit.de",
+      "url": "https://www.zeit.de/politik/deutschland/2026-12/cdu-abgeordnete-sachsen-anhalt-abstimmung-ulrich-siegmund",
+      "headline": "Die mysteriösen Fünf",
+      "image": "https://img.zeit.de/politik/deutschland/2026-12/cdu-abgeordnete-sachsen-anhalt-abstimmung-ulrich-siegmund-bild/super__767x511__mobile__scale_2",
+      "timestamp": "2026-12-12T13:03:26.087Z"
+    },
+    {
+      "publication": "Die Zeit",
+      "blueSkyHandle": "zeit.de",
+      "url": "https://www.zeit.de/politik/deutschland/2026-12/afd-landtagswahlen-umfragen-rechtsruck-bundeslaender",
+      "headline": "So weit reicht der Rechtsruck in Deutschland",
+      "image": "https://img.zeit.de/politik/deutschland/2026-12/teaser-rechtsruck-deutschland-bild/super__767x511__mobile__scale_2",
+      "timestamp": "2026-12-11T12:52:14.075Z"
+    },
     {
       "publication": "Die Zeit",
       "blueSkyHandle": "zeit.de",

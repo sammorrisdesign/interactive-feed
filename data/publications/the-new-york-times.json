@@ -1,6 +1,24 @@
 {
-  "lastUpdated": "2026-12-13T08:03:40.801Z",
+  "lastUpdated": "2026-12-13T23:59:32.929Z",
   "articles": [
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/13/well/dental-health-care-costs.html",
+      "headline": "Americans Can’t Afford Their Dental Care",
+      "image": "https://static01.nyt.com/images/2026/11/03/multimedia/comom-lphj/comom-lphj-articleLarge-v3.jpg",
+      "timestamp": "2026-12-13T23:13:35.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/13/world/africa/ebola-eastern-congo-challenges.html",
+      "headline": "We Know How to Stop Ebola. Why Can’t We Stop It Here?",
+      "image": "https://static01.nyt.com/images/2026/12/11/multimedia/2026-11-16-ebola-challenges-index/2026-11-16-ebola-challenges-index-articleLarge-v2.jpg",
+      "timestamp": "2026-12-13T10:00:53.000Z",
+      "isTemplated": false
+    },
     {
       "publication": "The New York Times",
       "blueSkyHandle": "nytimes.com",
