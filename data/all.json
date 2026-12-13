@@ -1,6 +1,23 @@
 {
-  "lastUpdated": "2026-12-12T19:14:47.838Z",
+  "lastUpdated": "2026-12-13T08:03:42.231Z",
   "articles": [
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/australia-news/ng-interactive/2026/dec/13/bondi-beach-terror-attack-first-anniversary-horrifying-eight-minutes-changed-australia-forever-ntwnfb",
+      "headline": "‘I shielded her with my love in the midst of terror’: a horrifying eight minutes at Bondi beach changed Australia for ever",
+      "image": "https://i.guim.co.uk/img/media/9def499df766db1fa0e63367ac73ef6bd2dd1c93/0_0_5115_4092/master/5115.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=76d6f93a77a8ed67414c494284616675",
+      "timestamp": "2026-12-13T06:00:03.000Z"
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/12/us/jeffrey-epstein-network.html",
+      "headline": "‘Jeffreyland’: How Epstein Built a Web of Elite Men and Women He Exploited",
+      "image": "https://static01.nyt.com/images/2026/12/09/multimedia/epstein-liasons-promo/epstein-liasons-promo-articleLarge.jpg",
+      "timestamp": "2026-12-12T20:01:32.000Z",
+      "isTemplated": false
+    },
     {
       "publication": "The Guardian",
       "blueSkyHandle": "theguardian.com",

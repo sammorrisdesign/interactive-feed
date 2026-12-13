@@ -1,6 +1,15 @@
 {
-  "lastUpdated": "2026-12-12T19:14:45.064Z",
+  "lastUpdated": "2026-12-13T08:03:40.801Z",
   "articles": [
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/12/us/jeffrey-epstein-network.html",
+      "headline": "‘Jeffreyland’: How Epstein Built a Web of Elite Men and Women He Exploited",
+      "image": "https://static01.nyt.com/images/2026/12/09/multimedia/epstein-liasons-promo/epstein-liasons-promo-articleLarge.jpg",
+      "timestamp": "2026-12-12T20:01:32.000Z",
+      "isTemplated": false
+    },
     {
       "publication": "The New York Times",
       "blueSkyHandle": "nytimes.com",
