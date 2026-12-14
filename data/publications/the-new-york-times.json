@@ -1,6 +1,33 @@
 {
-  "lastUpdated": "2026-12-13T23:59:32.929Z",
+  "lastUpdated": "2026-12-14T13:31:42.108Z",
   "articles": [
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html",
+      "headline": "I Enrolled an A.I. Agent in College. It Just Graduated.",
+      "image": "https://static01.nyt.com/images/2026/12/14/opinion/14walz-promo/14walz-promo-articleLarge.png",
+      "timestamp": "2026-12-14T10:03:38.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/14/nyregion/nyc-budgeting-affordability-davis.html",
+      "headline": "How a D.J. and Talent Buyer Lives on $80,000 in Bushwick",
+      "image": "https://static01.nyt.com/images/2026/12/09/multimedia/affording-davis-top-03-khzb/affording-davis-top-03-khzb-articleLarge.jpg",
+      "timestamp": "2026-12-14T10:03:35.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/13/world/asia/quake-tracker-china-gansu.html",
+      "headline": "Map: 5.4-Magnitude Earthquake Shakes China",
+      "image": "https://static01.nyt.com/images/2026/12/13/world/13wea-quake-tracker-china-nytibuie-v2-index/13wea-quake-tracker-china-nytibuie-v2-index-articleLarge-v5.jpg",
+      "timestamp": "2026-12-14T03:34:51.000Z",
+      "isTemplated": false
+    },
     {
       "publication": "The New York Times",
       "blueSkyHandle": "nytimes.com",
