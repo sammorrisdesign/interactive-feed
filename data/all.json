@@ -1,6 +1,82 @@
 {
-  "lastUpdated": "2026-12-14T13:31:46.794Z",
+  "lastUpdated": "2026-12-15T11:08:38.275Z",
   "articles": [
+    {
+      "publication": "Kontinentalist",
+      "blueSkyHandle": "kontinentalist.bsky.social",
+      "url": "https://kontinentalist.com/stories/closing",
+      "image": "https://cdn-media.kontinentalist.com/were-closing/were-closing-1797319481.jpg",
+      "timestamp": "2026-12-15T15:26:31.000Z"
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-15/",
+      "headline": "NFL Week 15 Power Rankings: You decide",
+      "image": "https://static01.nyt.com/athletic/uploads/wp/2026/11/10160020/NFL_PowerRankings_Promo-W15.png",
+      "timestamp": "2026-12-15T10:30:57.000Z"
+    },
+    {
+      "publication": "Die Zeit",
+      "blueSkyHandle": "zeit.de",
+      "url": "https://www.zeit.de/politik/ausland/2026-12/russische-drohnenfabrik-jet-drones-flugabwehr-satellitenbilder",
+      "headline": "Auf diese Terrorfabrik setzt Putin im Krieg gegen die Ukraine",
+      "image": "https://img.zeit.de/politik/ausland/2026-12/russische-drohnenfabrik-jet-drones-flugabwehr-satellitenbilder-teaser/super__767x511__mobile__scale_2",
+      "timestamp": "2026-12-15T06:10:09.221Z"
+    },
+    {
+      "publication": "The Straits Times",
+      "url": "https://www.straitstimes.com/multimedia/photos/today-in-pictures-dec-15-2026",
+      "headline": "Today in Pictures, Dec 15, 2026",
+      "image": "https://cassette.sphdigital.com.sg/image/straitstimes/f5a108eb9e78adafc8c8cdd413b999bfae027b10673ce277b5e934431f3d81cc?t=og",
+      "timestamp": "2026-12-15T04:50:42.000Z"
+    },
+    {
+      "publication": "Tages-Anzeiger",
+      "url": "https://www.tagesanzeiger.ch/mogelpackung-roentgentest-zeigt-viel-luft-in-zwoelf-produkten-174570344654",
+      "headline": "Produkte im Röntgen-Check: So viel Luft steckt in unseren Einkäufen",
+      "timestamp": "2026-12-15T04:44:04.000Z"
+    },
+    {
+      "publication": "NZZ",
+      "blueSkyHandle": "nzz.ch",
+      "url": "https://www.nzz.ch/visuals/satellitenbilder-zeigen-von-der-sprengstofffabrik-in-baric-ist-kaum-etwas-uebrig-ld.10091778",
+      "headline": "Satellitenbilder zeigen: Von der Sprengstofffabrik in Baric ist kaum etwas übrig",
+      "image": "https://img-msp-prod.nzz.ch/2026/12/14/853b1c4e-b1ca-4834-84ff-514c2a7bf9c6.jpg?width=1200&height=675&fit=bounds&quality=75&auto=webp&crop=1920,1080,x0,y0&wmark=nzz",
+      "timestamp": "2026-12-15T04:30:00.000Z"
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/14/well/cancer-family-history-genetics-egbert.html",
+      "headline": "The Family Haunted by Cancer",
+      "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15WELL-CANCER-FAMILY0-vzhb/15WELL-CANCER-FAMILY0-vzhb-articleLarge.jpg",
+      "timestamp": "2026-12-15T01:00:34.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The Straits Times",
+      "url": "https://www.straitstimes.com/multimedia/2026-in-visual-stories-and-digital-graphics",
+      "headline": "2026 in visual stories and digital graphics",
+      "image": "https://www.straitstimes.com/multimedia/graphics/assets/facebook_images/2026/12/visual-stories-and-digital-graphics-2026/visual-stories-and-digital-graphics-2026.jpg",
+      "timestamp": "2026-12-14T21:00:00.000Z"
+    },
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/film/ng-interactive/2026/dec/14/the-10-best-australian-films-of-2026",
+      "headline": "The 10 best Australian films of 2026",
+      "image": "https://i.guim.co.uk/img/media/d73d9ce4e9961484be8305d99b10ac14e53c755b/497_0_2109_1688/master/2109.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=44f6846d4161c87676ed9ea25cd70933",
+      "timestamp": "2026-12-14T14:00:55.000Z"
+    },
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/world/ng-interactive/2026/dec/14/martin-moore-jim-crow-execution-dissection",
+      "headline": "He was dissected in anatomy class and his skull ‘used as an ashtray’. Can Martin Moore ever receive dignity in death?",
+      "image": "https://i.guim.co.uk/img/media/a74d79f973454594175ce65968a619462e020e60/0_36_2817_2253/master/2817.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=b64f0e9114f6113618829f574b622637",
+      "timestamp": "2026-12-14T14:00:53.000Z"
+    },
     {
       "publication": "Tages-Anzeiger",
       "url": "https://www.tagesanzeiger.ch/zuerich-auslaenderanteil-erreicht-rekord-von-34-4-prozent-260180635557",
@@ -977,6 +1053,14 @@
       "headline": "Booth-by-booth Victorian election results map: see where the 2026 state election was won and lost, and how polling booths near you voted",
       "image": "https://i.guim.co.uk/img/media/50b118724d1ed5bde89b2f8e07601cc1e472b2ce/0_0_1300_1040/master/1300.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=511af6542711f197a5fde8441da25d46",
       "timestamp": "2026-12-04T00:52:37.000Z"
+    },
+    {
+      "publication": "Boston Globe",
+      "blueSkyHandle": "bostonglobe.bsky.social",
+      "url": "https://apps.bostonglobe.com/2026/12/metro/boston-traffic-rush-hour-expanding/",
+      "headline": "Think you understand Boston rush hour? Think again.",
+      "image": "https://apps.bostonglobe.com/2026/12/metro/boston-traffic-rush-hour-expanding/static/aa3f9a65bbd606c3059c93293536644f/47498/HD3DWLAL35H7JCHPRHLBAWDOXQ.jpg",
+      "timestamp": "2026-12-04T00:00:00.000Z"
     },
     {
       "publication": "The New York Times",
@@ -2961,6 +3045,22 @@
       "headline": "‘My biggest fear was being shot down’: how an injured Ukrainian soldier was evacuated by drone",
       "image": "https://i.guim.co.uk/img/media/ea6f92671552b4050dc27bc34b4ee5f26d0b9d39/293_0_1637_1310/master/1637.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=04c5210d84ce814d0fc5221b017fdc86",
       "timestamp": "2026-11-07T05:00:02.000Z"
+    },
+    {
+      "publication": "Boston Globe",
+      "blueSkyHandle": "bostonglobe.bsky.social",
+      "url": "https://apps.bostonglobe.com/2026/11/business/healthcare/boston-primary-care-doctor-shortage-wait-times/",
+      "headline": "Boston is a medical powerhouse. Why is it so hard to get primary care?",
+      "image": "https://apps.bostonglobe.com/2026/11/business/healthcare/boston-primary-care-doctor-shortage-wait-times/static/e4045a2c629e291c86affbd69b405af5/47498/JNQ6GNMRLPRPEROQBIEUZH6JRA.jpg",
+      "timestamp": "2026-11-07T00:00:00.000Z"
+    },
+    {
+      "publication": "Boston Globe",
+      "blueSkyHandle": "bostonglobe.bsky.social",
+      "url": "https://apps.bostonglobe.com/2026/11/business/healthcare/greater-boston-primary-care-doctor-survey/",
+      "headline": "Why is primary care broken? 250+ doctors in Massachusetts weighed in.",
+      "image": "https://apps.bostonglobe.com/2026/11/business/healthcare/greater-boston-primary-care-doctor-survey/static/f6266fed2cf374419ccbaaf402da1696/47498/OS6WWA5IQVALDOUUVFMTNNOL3Q.jpg",
+      "timestamp": "2026-11-07T00:00:00.000Z"
     },
     {
       "publication": "The New York Times",

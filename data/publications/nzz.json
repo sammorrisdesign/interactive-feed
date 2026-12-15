@@ -1,6 +1,14 @@
 {
-  "lastUpdated": "2026-12-13T23:59:28.553Z",
+  "lastUpdated": "2026-12-15T11:08:22.866Z",
   "articles": [
+    {
+      "publication": "NZZ",
+      "blueSkyHandle": "nzz.ch",
+      "url": "https://www.nzz.ch/visuals/satellitenbilder-zeigen-von-der-sprengstofffabrik-in-baric-ist-kaum-etwas-uebrig-ld.10091778",
+      "headline": "Satellitenbilder zeigen: Von der Sprengstofffabrik in Baric ist kaum etwas übrig",
+      "image": "https://img-msp-prod.nzz.ch/2026/12/14/853b1c4e-b1ca-4834-84ff-514c2a7bf9c6.jpg?width=1200&height=675&fit=bounds&quality=75&auto=webp&crop=1920,1080,x0,y0&wmark=nzz",
+      "timestamp": "2026-12-15T04:30:00.000Z"
+    },
     {
       "publication": "NZZ",
       "blueSkyHandle": "nzz.ch",

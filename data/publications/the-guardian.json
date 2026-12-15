@@ -1,6 +1,22 @@
 {
-  "lastUpdated": "2026-12-13T23:59:32.906Z",
+  "lastUpdated": "2026-12-15T11:08:26.532Z",
   "articles": [
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/film/ng-interactive/2026/dec/14/the-10-best-australian-films-of-2026",
+      "headline": "The 10 best Australian films of 2026",
+      "image": "https://i.guim.co.uk/img/media/d73d9ce4e9961484be8305d99b10ac14e53c755b/497_0_2109_1688/master/2109.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=44f6846d4161c87676ed9ea25cd70933",
+      "timestamp": "2026-12-14T14:00:55.000Z"
+    },
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/world/ng-interactive/2026/dec/14/martin-moore-jim-crow-execution-dissection",
+      "headline": "He was dissected in anatomy class and his skull ‘used as an ashtray’. Can Martin Moore ever receive dignity in death?",
+      "image": "https://i.guim.co.uk/img/media/a74d79f973454594175ce65968a619462e020e60/0_36_2817_2253/master/2817.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=b64f0e9114f6113618829f574b622637",
+      "timestamp": "2026-12-14T14:00:53.000Z"
+    },
     {
       "publication": "The Guardian",
       "blueSkyHandle": "theguardian.com",
