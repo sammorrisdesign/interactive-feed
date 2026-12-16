@@ -1,6 +1,14 @@
 {
-  "lastUpdated": "2026-12-16T05:07:57.235Z",
+  "lastUpdated": "2026-12-16T16:12:49.748Z",
   "articles": [
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/tv-and-radio/ng-interactive/2026/dec/16/15-best-australian-tv-shows-of-2026",
+      "headline": "The 15 best Australian TV shows of 2026",
+      "image": "https://i.guim.co.uk/img/media/db1606c4be82dad72425a1a6a5d2b6cd03654dbf/0_508_4000_3200/master/4000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=070dbc1458617e76b95f5a70620a9e0d",
+      "timestamp": "2026-12-16T14:00:40.000Z"
+    },
     {
       "publication": "The Guardian",
       "blueSkyHandle": "theguardian.com",

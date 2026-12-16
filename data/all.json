@@ -1,6 +1,34 @@
 {
-  "lastUpdated": "2026-12-16T05:08:00.449Z",
+  "lastUpdated": "2026-12-16T16:12:54.255Z",
   "articles": [
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/tv-and-radio/ng-interactive/2026/dec/16/15-best-australian-tv-shows-of-2026",
+      "headline": "The 15 best Australian TV shows of 2026",
+      "image": "https://i.guim.co.uk/img/media/db1606c4be82dad72425a1a6a5d2b6cd03654dbf/0_508_4000_3200/master/4000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=070dbc1458617e76b95f5a70620a9e0d",
+      "timestamp": "2026-12-16T14:00:40.000Z"
+    },
+    {
+      "publication": "Tages-Anzeiger",
+      "url": "https://www.tagesanzeiger.ch/corona-und-grippe-beide-wellen-steigen-in-der-schweiz-834450894644",
+      "headline": "Viren-Dashboard: Corona-Welle steigt steil an – und nun beginnt auch die Grippezeit",
+      "timestamp": "2026-12-16T11:41:05.000Z"
+    },
+    {
+      "publication": "SRF",
+      "url": "https://www.srf.ch/news/schweiz/crans-montana-ein-jahr-danach-ich-will-wieder-fussball-spielen-aber-es-ist-kompliziert",
+      "headline": "Crans-Montana ein Jahr danach – «Ich will wieder Fussball spielen, aber es ist kompliziert»",
+      "image": "https://www.srf.ch/static/cms/images/branded_srf_news/fc7e87.jpg",
+      "timestamp": "2026-12-16T10:31:52.000Z"
+    },
+    {
+      "publication": "The Straits Times",
+      "url": "https://www.straitstimes.com/multimedia/photos/today-in-pictures-dec-16-2026",
+      "headline": "Today in Pictures, Dec 16, 2026",
+      "image": "https://cassette.sphdigital.com.sg/image/straitstimes/b6792ec0a4e8008531a16eeb0ad22b00e8086cf2f58272836235144a56ac402d?t=og",
+      "timestamp": "2026-12-16T05:39:19.000Z"
+    },
     {
       "publication": "The New York Times",
       "blueSkyHandle": "nytimes.com",
@@ -1620,6 +1648,13 @@
       "image": "https://static01.nyt.com/images/2026/11/26/multimedia/26trav-hours-penang-bjfc/26trav-hours-penang-bjfc-articleLarge-v23.jpg",
       "timestamp": "2026-11-26T10:04:06.000Z",
       "isTemplated": false
+    },
+    {
+      "publication": "FT",
+      "blueSkyHandle": "data.ft.com",
+      "url": "https://www.ft.com/content/168aa97b-1a58-480e-a995-31287308432f",
+      "headline": "How Britain taxed itself into a corner",
+      "timestamp": "2026-11-26T05:00:12.000Z"
     },
     {
       "publication": "CNA",
