@@ -1,6 +1,15 @@
 {
-  "lastUpdated": "2026-12-15T11:08:26.554Z",
+  "lastUpdated": "2026-12-16T05:07:57.266Z",
   "articles": [
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/15/us/alex-pretti-jesus-ochoa-ice-murder-charges-document.html",
+      "headline": "Read the Murder Charges Against the Border Patrol Agent Jesus Ochoa",
+      "image": "https://static01.nyt.com/images/2026/12/15/doc-prettichargingdocredacted-promo/doc-prettichargingdocredacted-promo-articleLarge.png",
+      "timestamp": "2026-12-15T20:09:06.000Z",
+      "isTemplated": false
+    },
     {
       "publication": "The New York Times",
       "blueSkyHandle": "nytimes.com",

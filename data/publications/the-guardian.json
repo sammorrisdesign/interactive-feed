@@ -1,6 +1,22 @@
 {
-  "lastUpdated": "2026-12-15T11:08:26.532Z",
+  "lastUpdated": "2026-12-16T05:07:57.235Z",
   "articles": [
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/15/epa-shutting-down-web-archive",
+      "headline": "US environment agency shutting down key tool to fight climate crisis and pollution",
+      "image": "https://i.guim.co.uk/img/media/b25df0ea5a5ee053549ecada13ef64fd06ff1c35/0_307_2101_1681/master/2101.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=1d2c60b7137ed28fbee0f125101d6e49",
+      "timestamp": "2026-12-15T16:00:01.000Z"
+    },
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/15/prediction-markets-probability-ai-future",
+      "headline": "Probability has become a menace - but I refuse to be predicted | Julia Carrie Wong",
+      "image": "https://i.guim.co.uk/img/media/e94fbefdd2ad2005631b43759e4a6b0a1db4bd5a/0_239_2400_1919/master/2400.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=b96f6f43ceeba3908b20c072e7daba76",
+      "timestamp": "2026-12-15T13:00:09.000Z"
+    },
     {
       "publication": "The Guardian",
       "blueSkyHandle": "theguardian.com",
