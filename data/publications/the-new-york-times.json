@@ -1,6 +1,42 @@
 {
-  "lastUpdated": "2026-12-17T16:46:49.259Z",
+  "lastUpdated": "2026-12-17T20:55:26.903Z",
   "articles": [
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/polls/mississippi-governor-election-polls-2027.html",
+      "headline": "Mississippi Governor Election 2027: Latest Polls",
+      "image": "https://static01.nyt.com/images/2026/12/17/us/polls-promo-generic-polling/polls-promo-generic-polling-articleLarge.jpg",
+      "timestamp": "2026-12-17T19:11:49.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/polls/kentucky-governor-election-polls-2027.html",
+      "headline": "Kentucky Governor Election 2027: Latest Polls",
+      "image": "https://static01.nyt.com/images/2026/12/17/us/polls-promo-generic-polling/polls-promo-generic-polling-articleLarge.jpg",
+      "timestamp": "2026-12-17T19:09:02.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/polls/louisiana-governor-election-polls-2027.html",
+      "headline": "Louisiana Governor Election 2027: Latest Polls",
+      "image": "https://static01.nyt.com/images/2026/12/17/us/polls-promo-generic-polling/polls-promo-generic-polling-articleLarge.jpg",
+      "timestamp": "2026-12-17T19:07:49.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/17/magazine/unfinished-projects-2026.html",
+      "headline": "Projects Left Unfinished by Gloria Steinem, Dolores Huerta, Bobby Weir and Others We Lost This Year",
+      "image": "https://static01.nyt.com/images/2026/12/18/magazine/unfinished-projects-2026-1797526532918/unfinished-projects-2026-1797526532918-articleLarge.png",
+      "timestamp": "2026-12-17T16:57:09.000Z",
+      "isTemplated": false
+    },
     {
       "publication": "The New York Times",
       "blueSkyHandle": "nytimes.com",

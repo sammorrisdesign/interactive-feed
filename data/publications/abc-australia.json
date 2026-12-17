@@ -1,6 +1,14 @@
 {
-  "lastUpdated": "2026-12-10T19:59:41.297Z",
+  "lastUpdated": "2026-12-17T20:55:26.856Z",
   "articles": [
+    {
+      "publication": "ABC Australia",
+      "blueSkyHandle": "news.abc.net.au",
+      "url": "https://www.abc.net.au/news/2026-12-18/unemployed-australians-jobless-stories/107498232",
+      "headline": "Fourteen Australians reveal the 'soul-suck' of being unemployed",
+      "image": "https://live-production.wcms.abc-cdn.net.au/8700b9dbb4e284a1c4421be02b4dc218?impolicy=wcms_crop_resize&cropH=952&cropW=1269&xPos=4&yPos=71&width=862&height=647",
+      "timestamp": null
+    },
     {
       "publication": "ABC Australia",
       "blueSkyHandle": "news.abc.net.au",
