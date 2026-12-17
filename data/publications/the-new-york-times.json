@@ -1,6 +1,15 @@
 {
-  "lastUpdated": "2026-12-17T10:17:05.458Z",
+  "lastUpdated": "2026-12-17T16:46:49.259Z",
   "articles": [
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/17/us/house-epstein-veto-override.html",
+      "headline": "How Every House Member Voted to Override Trump’s Veto on the Epstein Bill",
+      "image": "https://static01.nyt.com/images/2026/12/17/us/house-epstein-veto-override-promo/house-epstein-veto-override-promo-articleLarge.png",
+      "timestamp": "2026-12-17T16:08:19.000Z",
+      "isTemplated": false
+    },
     {
       "publication": "The New York Times",
       "blueSkyHandle": "nytimes.com",

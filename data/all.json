@@ -1,6 +1,23 @@
 {
-  "lastUpdated": "2026-12-17T10:17:11.517Z",
+  "lastUpdated": "2026-12-17T16:46:53.781Z",
   "articles": [
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/17/us/house-epstein-veto-override.html",
+      "headline": "How Every House Member Voted to Override Trump’s Veto on the Epstein Bill",
+      "image": "https://static01.nyt.com/images/2026/12/17/us/house-epstein-veto-override-promo/house-epstein-veto-override-promo-articleLarge.png",
+      "timestamp": "2026-12-17T16:08:19.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/17/louisiana-eviction-system-photo-essay",
+      "headline": "A mother battles Louisiana’s eviction maze to stay in her home – photo essay",
+      "image": "https://i.guim.co.uk/img/media/18214eecf3b8f5839250e82e6eb20c6c62521e73/0_530_2534_2025/master/2534.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=770eb41424bafc8e11ef214ad8523916",
+      "timestamp": "2026-12-17T13:00:38.000Z"
+    },
     {
       "publication": "The New York Times",
       "blueSkyHandle": "nytimes.com",
@@ -58,6 +75,22 @@
       "headline": "Today in Pictures, Dec 17, 2026",
       "image": "https://cassette.sphdigital.com.sg/image/straitstimes/f387cbb90fda5134682a308711ea780171af4aad713f138b98d36c850c1e3c96?t=og",
       "timestamp": "2026-12-17T05:19:22.000Z"
+    },
+    {
+      "publication": "The Washington Post",
+      "blueSkyHandle": "washingtonpost.com",
+      "url": "https://www.washingtonpost.com/politics/interactive/2026/12/17/how-every-house-member-voted-override-trumps-veto-epstein-bill/",
+      "headline": "How every House member voted on overriding Trump’s veto of Epstein bill",
+      "image": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/PU54BIVQFJEJDHSUXGNO3EPQBQ.png&w=300",
+      "timestamp": "2026-12-17T00:00:00.000Z"
+    },
+    {
+      "publication": "The Washington Post",
+      "blueSkyHandle": "washingtonpost.com",
+      "url": "https://www.washingtonpost.com/nation/interactive/2026/12/17/california-races-save-beaches-cut-off-their-main-source-sand/",
+      "headline": "California races to save beaches cut off from their main source of sand",
+      "image": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/LCVBWGJYZALE5LQSJHABAC5YFA.jpg&w=300",
+      "timestamp": "2026-12-17T00:00:00.000Z"
     },
     {
       "publication": "The New York Times",
