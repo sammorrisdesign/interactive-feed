@@ -1,6 +1,22 @@
 {
-  "lastUpdated": "2026-12-16T16:12:49.748Z",
+  "lastUpdated": "2026-12-17T10:17:05.422Z",
   "articles": [
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/science/ng-interactive/2026/dec/17/billions-of-pixels-zoom-in-and-explore-nasas-astounding-new-images-of-the-cosmos",
+      "headline": "‘Billions of pixels’: zoom in and explore Nasa’s astounding new images of the cosmos",
+      "image": "https://i.guim.co.uk/img/media/9239935932d358bef92c009942a3112c977d0c7e/1_0_4998_4000/master/4998.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c85b871b6fdf0f4f2de70b69c2b9ef4c",
+      "timestamp": "2026-12-17T08:55:55.000Z"
+    },
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/artanddesign/ng-interactive/2026/dec/17/ai-tools-design-takeaways-fliers-posters-signs",
+      "headline": "Signs of the times: how AI tools are taking takeaway posters into the uncanny valley",
+      "image": "https://i.guim.co.uk/img/media/f271984770f0267a43bddb14081b0c2984924a64/50_15_2854_2283/master/2854.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=38b1e5bba1c2ce3e7eac4dd226127a36",
+      "timestamp": "2026-12-17T08:36:01.000Z"
+    },
     {
       "publication": "The Guardian",
       "blueSkyHandle": "theguardian.com",

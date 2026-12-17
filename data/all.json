@@ -1,6 +1,64 @@
 {
-  "lastUpdated": "2026-12-16T23:09:42.979Z",
+  "lastUpdated": "2026-12-17T10:17:11.517Z",
   "articles": [
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/17/travel/things-to-do-zagreb-croatia.html",
+      "headline": "36 Hours in Zagreb, Croatia",
+      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17trav-hours-zagreb-vlbp/17trav-hours-zagreb-vlbp-articleLarge.jpg",
+      "timestamp": "2026-12-17T10:03:16.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/17/opinion/list-of-lists.html",
+      "headline": "The Ideas, Moments and Memes That Shaped the Year",
+      "image": "https://static01.nyt.com/images/2026/12/17/opinion/17list-of-lists-share-link-generic/17list-of-lists-share-link-generic-articleLarge.jpg",
+      "timestamp": "2026-12-17T10:02:11.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/athletic/interactive/surprisingly-possible-nfl-playoff-scenarios-2026/",
+      "headline": "A Cowboys NFC East title, Bears-Broncos Super Bowl and more surprisingly possible scenarios",
+      "image": "https://static01.nyt.com/athletic/uploads/wp/2026/12/16204428/121726_NFLPossibleImpossible-01-1.png",
+      "timestamp": "2026-12-17T10:00:43.000Z"
+    },
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/science/ng-interactive/2026/dec/17/billions-of-pixels-zoom-in-and-explore-nasas-astounding-new-images-of-the-cosmos",
+      "headline": "‘Billions of pixels’: zoom in and explore Nasa’s astounding new images of the cosmos",
+      "image": "https://i.guim.co.uk/img/media/9239935932d358bef92c009942a3112c977d0c7e/1_0_4998_4000/master/4998.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c85b871b6fdf0f4f2de70b69c2b9ef4c",
+      "timestamp": "2026-12-17T08:55:55.000Z"
+    },
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/artanddesign/ng-interactive/2026/dec/17/ai-tools-design-takeaways-fliers-posters-signs",
+      "headline": "Signs of the times: how AI tools are taking takeaway posters into the uncanny valley",
+      "image": "https://i.guim.co.uk/img/media/f271984770f0267a43bddb14081b0c2984924a64/50_15_2854_2283/master/2854.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=38b1e5bba1c2ce3e7eac4dd226127a36",
+      "timestamp": "2026-12-17T08:36:01.000Z"
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/17/us/politics/trump-epstein-veto.html",
+      "headline": "Read Trump’s Message Vetoing the Epstein Files Bill",
+      "image": "https://static01.nyt.com/images/2026/12/17/doc-trumphr185-promo/doc-trumphr185-promo-articleLarge.png",
+      "timestamp": "2026-12-17T07:38:02.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The Straits Times",
+      "url": "https://www.straitstimes.com/multimedia/photos/today-in-pictures-dec-17-2026",
+      "headline": "Today in Pictures, Dec 17, 2026",
+      "image": "https://cassette.sphdigital.com.sg/image/straitstimes/f387cbb90fda5134682a308711ea780171af4aad713f138b98d36c850c1e3c96?t=og",
+      "timestamp": "2026-12-17T05:19:22.000Z"
+    },
     {
       "publication": "The New York Times",
       "blueSkyHandle": "nytimes.com",
