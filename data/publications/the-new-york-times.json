@@ -1,6 +1,42 @@
 {
-  "lastUpdated": "2026-12-17T20:55:26.903Z",
+  "lastUpdated": "2026-12-18T00:10:06.878Z",
   "articles": [
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026-culture.html",
+      "headline": "2026 Faces Quiz: Culture",
+      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/2026-11-24-faces-quiz-extra-culture/2026-11-24-faces-quiz-extra-culture-articleLarge-v2.jpg",
+      "timestamp": "2026-12-17T23:57:58.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026.html",
+      "headline": "2026 Faces Quiz",
+      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/2026-11-24-faces-quiz-index/2026-11-24-faces-quiz-index-articleLarge-v2.jpg",
+      "timestamp": "2026-12-17T23:57:58.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026-sports.html",
+      "headline": "2026 Faces Quiz: Sports",
+      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/2026-11-24-faces-quiz-extra-sports/2026-11-24-faces-quiz-extra-sports-articleLarge-v2.jpg",
+      "timestamp": "2026-12-17T23:57:58.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/17/briefing/faces-quiz-2026-politics.html",
+      "headline": "2026 Faces Quiz: Politics",
+      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/2026-11-24-faces-quiz-extra-politics/2026-11-24-faces-quiz-extra-politics-articleLarge-v2.jpg",
+      "timestamp": "2026-12-17T23:57:58.000Z",
+      "isTemplated": false
+    },
     {
       "publication": "The New York Times",
       "blueSkyHandle": "nytimes.com",
