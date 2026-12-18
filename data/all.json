@@ -1,6 +1,200 @@
 {
-  "lastUpdated": "2026-12-18T17:25:57.321Z",
+  "lastUpdated": "2026-12-18T21:16:12.601Z",
   "articles": [
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/18/magazine/wendell-berry-writer.html",
+      "headline": "Wendell Berry Believed in Innovation That Did Not Rely on Computers",
+      "image": "https://static01.nyt.com/images/2026/12/27/magazine/27mag-berry/27mag-berry-articleLarge.jpg",
+      "timestamp": "2026-12-18T20:58:14.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/18/magazine/annie-dillard-writer.html",
+      "headline": "Annie Dillard Was a Transcendent Writer With Rough Edges",
+      "image": "https://static01.nyt.com/images/2026/12/27/magazine/27mag-Dillard-Jill-Krementz/27mag-Dillard-Jill-Krementz-articleLarge.jpg",
+      "timestamp": "2026-12-18T20:57:34.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/18/magazine/lindsey-graham-senator.html",
+      "headline": "Lindsey Graham Wanted to Be Relevant at All Costs",
+      "image": "https://static01.nyt.com/images/2026/12/07/magazine/mag27-graham/mag27-graham-articleLarge.jpg",
+      "timestamp": "2026-12-18T20:56:41.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/18/magazine/jerry-koosman-pitcher-mets.html",
+      "headline": "Jerry Koosman Was Overshadowed by His Mets Teammate, but He Was OK With That",
+      "image": "https://static01.nyt.com/images/2026/12/27/magazine/27mag-koosman/27mag-koosman-articleLarge.jpg",
+      "timestamp": "2026-12-18T20:56:02.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/18/magazine/peabo-bryson-singer.html",
+      "headline": "Peabo Bryson Was a Singer Who Made You Desperate to Be in Love",
+      "image": "https://static01.nyt.com/images/2026/12/27/magazine/27mag-bryson/27mag-bryson-articleLarge-v2.jpg",
+      "timestamp": "2026-12-18T20:55:18.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/18/magazine/bill-harris-sla-patty-hearst.html",
+      "headline": "Bill Harris, the Man Who Kidnapped Patty Hearst, Just ‘Wanted to Inspire’",
+      "image": "https://static01.nyt.com/images/2026/12/27/magazine/27mag-harris/27mag-harris-articleLarge.jpg",
+      "timestamp": "2026-12-18T20:54:30.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/18/magazine/yayoi-kusama-artist.html",
+      "headline": "Yayoi Kusama Painted the World With Polka Dots. Her Inner World Was Far Darker.",
+      "image": "https://static01.nyt.com/images/2026/12/27/magazine/27mag-kusama/27mag-kusama-articleLarge.jpg",
+      "timestamp": "2026-12-18T20:53:46.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/18/magazine/anthony-head-actor.html",
+      "headline": "In Anthony Head, Fans Saw the Surrogate Father They’d Always Wanted",
+      "image": "https://static01.nyt.com/images/2026/12/27/magazine/27mag-head/27mag-head-articleLarge.jpg",
+      "timestamp": "2026-12-18T20:52:54.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/18/magazine/barney-frank-congressman.html",
+      "headline": "Barney Frank Was Impatient. But Not About the Political Process.",
+      "image": "https://static01.nyt.com/images/2026/12/27/magazine/27mag-frank/27mag-frank-articleLarge-v2.jpg",
+      "timestamp": "2026-12-18T20:52:11.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/18/magazine/robert-mueller-fbi-director.html",
+      "headline": "Robert Mueller Wanted to Stay Out of the Spotlight. He Couldn’t Escape It.",
+      "image": "https://static01.nyt.com/images/2026/12/27/magazine/27mag-mueller/27mag-mueller-articleLarge.jpg",
+      "timestamp": "2026-12-18T20:51:24.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/18/magazine/virginia-oliver-lobster-lady.html",
+      "headline": "Virginia Oliver Fished Lobster Past the Age of 100",
+      "image": "https://static01.nyt.com/images/2026/12/27/magazine/27mag-oliver/27mag-oliver-articleLarge.jpg",
+      "timestamp": "2026-12-18T20:50:38.000Z"
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/18/magazine/shirley-raines-activist.html",
+      "headline": "Shirley Raines Helped the Homeless of Skid Row Feel Beautiful",
+      "image": "https://static01.nyt.com/images/2026/12/27/magazine/27mag-raines/27mag-raines-articleLarge.jpg",
+      "timestamp": "2026-12-18T20:49:44.000Z"
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/18/magazine/claudine-longet-singer.html",
+      "headline": "Claudine Longet, the French Singer and Actress Who Ended Up on Trial for Murder",
+      "image": "https://static01.nyt.com/images/2026/12/27/magazine/27mag-longet/27mag-longet-articleLarge-v3.jpg",
+      "timestamp": "2026-12-18T20:48:58.000Z"
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/18/magazine/dolly-parton-singer.html",
+      "headline": "Dolly Parton Took On the World Without Leaving Appalachia Behind",
+      "image": "https://static01.nyt.com/images/2026/12/27/magazine/27mag-parton/27mag-parton-articleLarge-v2.jpg",
+      "timestamp": "2026-12-18T20:47:35.000Z"
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/18/magazine/robert-trivers-biologist.html",
+      "headline": "He Was a Pioneer in Evolutionary Psychology. Then His Life Unraveled.",
+      "image": "https://static01.nyt.com/images/2026/12/27/magazine/27mag-trivers/27mag-trivers-articleLarge.jpg",
+      "timestamp": "2026-12-18T20:46:40.000Z"
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/18/magazine/duncan-sheik-musician.html",
+      "headline": "Feeling Trapped by a Hit Record, Duncan Sheik Found a Home on Broadway",
+      "image": "https://static01.nyt.com/images/2026/12/27/magazine/27mag-sheik/27mag-sheik-articleLarge-v2.jpg",
+      "timestamp": "2026-12-18T20:45:49.000Z"
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/18/magazine/betye-saar-artist.html",
+      "headline": "Betye Saar Used Castoff Objects to Assemble Stories of Black Womanhood",
+      "image": "https://static01.nyt.com/images/2026/12/27/magazine/27mag-saar/27mag-saar-articleLarge.jpg",
+      "timestamp": "2026-12-18T20:44:37.000Z"
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/18/magazine/hayden-panettiere-actress.html",
+      "headline": "Hayden Panettiere's Onscreen Traumas Blurred With Her Own",
+      "image": "https://static01.nyt.com/images/2026/12/27/magazine/27mag-Panettiere-image/27mag-Panettiere-image-articleLarge-v3.jpg",
+      "timestamp": "2026-12-18T20:43:05.000Z"
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/18/magazine/frederick-wiseman-director-documentaries.html",
+      "headline": "Frederick Wiseman Captured How Absurd and Beautiful the World Can Be",
+      "image": "https://static01.nyt.com/images/2026/12/27/magazine/27mag-wiseman/27mag-wiseman-articleLarge.jpg",
+      "timestamp": "2026-12-18T20:41:03.000Z"
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/18/magazine/judith-rapoport-psychiatry-ocd.html",
+      "headline": "Judith Rapoport Helped the World Better Understand O.C.D.",
+      "image": "https://static01.nyt.com/images/2026/12/27/magazine/27mag-Rapoport-image/27mag-Rapoport-image-articleLarge-v2.jpg",
+      "timestamp": "2026-12-18T20:38:34.000Z"
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/18/magazine/benjamin-alire-saenz-writer.html",
+      "headline": "The Ex-Priest Who Became a Hero to Young Queer Readers",
+      "image": "https://static01.nyt.com/images/2026/12/27/magazine/27mag-saenz/27mag-saenz-articleLarge-v3.jpg",
+      "timestamp": "2026-12-18T20:36:58.000Z"
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/18/magazine/celebrity-artist-deaths-2026.html",
+      "headline": "The Lives They Lived: Remembering Those Who Died in 2026.",
+      "image": "https://static01.nyt.com/images/2026/12/27/magazine/27mag-tltlmainpage/27mag-tltlmainpage-articleLarge-v4.jpg",
+      "timestamp": "2026-12-18T20:32:09.000Z"
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/18/style/gift-giving-personality-quiz.html",
+      "headline": "What’s Your Gifting Personality?",
+      "image": "https://static01.nyt.com/images/2026/12/20/fashion/00ST-gifting-personality/00ST-gifting-personality-articleLarge.png",
+      "timestamp": "2026-12-18T19:36:56.000Z"
+    },
     {
       "publication": "The New York Times",
       "blueSkyHandle": "nytimes.com",
