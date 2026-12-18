@@ -1,6 +1,29 @@
 {
-  "lastUpdated": "2026-12-18T05:44:23.833Z",
+  "lastUpdated": "2026-12-18T11:56:41.658Z",
   "articles": [
+    {
+      "publication": "SRF",
+      "url": "https://www.srf.ch/news/wirtschaft/wie-kinder-armut-erleben-ich-haette-gerne-ein-eigenes-zimmer-mit-tuer",
+      "headline": "Wie Kinder Armut erleben – «Ich hätte gerne ein eigenes Zimmer mit Tür»",
+      "image": "https://www.srf.ch/static/cms/images/branded_srf_news/545c40.jpg",
+      "timestamp": "2026-12-18T10:37:46.000Z"
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/18/business/media/avengers-dune-imax-infinity-vision.html",
+      "headline": "Today’s Moviegoing: $50 Tickets, Giant Screens and Jiggling Seats",
+      "timestamp": "2026-12-18T10:03:05.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/tv-and-radio/ng-interactive/2026/dec/18/sacks-appeal-its-your-bumper-christmas-tv-guide",
+      "headline": "Sacks appeal! It’s your bumper Christmas TV guide",
+      "image": "https://i.guim.co.uk/img/media/180053cfd20ff3c3312dfb92fc70c240bea45e2f/0_0_15834_12666/master/15834.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=5427876e49aa088cc40f7572cdb11d7f",
+      "timestamp": "2026-12-18T06:00:01.000Z"
+    },
     {
       "publication": "The Straits Times",
       "url": "https://www.straitstimes.com/multimedia/photos/today-in-pictures-dec-18-2026",
@@ -23,6 +46,22 @@
       "image": "https://static01.nyt.com/images/2026/12/16/multimedia/2026-12-08-ai-encryption-index/2026-12-08-ai-encryption-index-articleLarge-v2.png",
       "timestamp": "2026-12-18T01:13:24.000Z",
       "isTemplated": false
+    },
+    {
+      "publication": "The Washington Post",
+      "blueSkyHandle": "washingtonpost.com",
+      "url": "https://www.washingtonpost.com/world/interactive/2026/12/18/what-daily-life-looks-like-cuba-us-pressure-chokes-economy/",
+      "headline": "What daily life looks like in Cuba as U.S. pressure chokes the country",
+      "image": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/MU46A67T2CQMKPVVCSCXN2WE4U.jpg&w=300",
+      "timestamp": "2026-12-18T00:00:00.000Z"
+    },
+    {
+      "publication": "The Washington Post",
+      "blueSkyHandle": "washingtonpost.com",
+      "url": "https://www.washingtonpost.com/entertainment/movies/interactive/2026/12/18/are-you-an-avengers-doomsday-or-dune-person-take-our-quiz-find-out/",
+      "headline": "Are you an ‘Avengers: Doomsday’ or ‘Dune’ person? Take our quiz to find out.",
+      "image": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/BK6YEFLOWRDOTFYNH5HIA2JZWA.jpg&w=300",
+      "timestamp": "2026-12-18T00:00:00.000Z"
     },
     {
       "publication": "The New York Times",
