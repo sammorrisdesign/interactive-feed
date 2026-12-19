@@ -1,6 +1,41 @@
 {
-  "lastUpdated": "2026-12-18T21:16:12.601Z",
+  "lastUpdated": "2026-12-19T11:27:17.601Z",
   "articles": [
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/19/us/supreme-court-memo-doj-leak.html",
+      "headline": "The Supreme Court’s Memo to the Department of Justice, Annotated",
+      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/2026-12-15-scotus-doj-index/2026-12-15-scotus-doj-index-articleLarge-v3.png",
+      "timestamp": "2026-12-19T10:01:53.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/19/world/europe/putin-russia-ukraine-war-frontline-maps.html",
+      "headline": "Putin’s Alternative Battlefield Reality",
+      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/2026-12-02-putin-reality-index/2026-12-02-putin-reality-index-articleLarge.jpg",
+      "timestamp": "2026-12-19T10:01:38.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/19/nyregion/jim-henson-creature-shop-muppets-puppets.html",
+      "headline": "Who Dyes Cookie Monster’s Fur?",
+      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/MUPPETS-FINAL-EYES-promo/MUPPETS-FINAL-EYES-promo-articleLarge.jpg",
+      "timestamp": "2026-12-19T08:00:11.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/film/ng-interactive/2026/dec/19/guardian-critics-christmas-new-year-films-avengers-dune-paper-tiger",
+      "headline": "Heigh ho or hell no! Guardian critics on the UK’s Christmas and New Year film releases",
+      "image": "https://i.guim.co.uk/img/media/251679195a22460f4c678caf4a425963bdc562e9/928_0_2615_2092/master/2615.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2f54fb460b90d9269f6fdfcc7bd6116e",
+      "timestamp": "2026-12-19T06:00:32.000Z"
+    },
     {
       "publication": "The New York Times",
       "blueSkyHandle": "nytimes.com",

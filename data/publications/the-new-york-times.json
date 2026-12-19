@@ -1,6 +1,33 @@
 {
-  "lastUpdated": "2026-12-18T21:15:55.340Z",
+  "lastUpdated": "2026-12-19T11:27:13.421Z",
   "articles": [
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/19/us/supreme-court-memo-doj-leak.html",
+      "headline": "The Supreme Court’s Memo to the Department of Justice, Annotated",
+      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/2026-12-15-scotus-doj-index/2026-12-15-scotus-doj-index-articleLarge-v3.png",
+      "timestamp": "2026-12-19T10:01:53.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/19/world/europe/putin-russia-ukraine-war-frontline-maps.html",
+      "headline": "Putin’s Alternative Battlefield Reality",
+      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/2026-12-02-putin-reality-index/2026-12-02-putin-reality-index-articleLarge.jpg",
+      "timestamp": "2026-12-19T10:01:38.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/19/nyregion/jim-henson-creature-shop-muppets-puppets.html",
+      "headline": "Who Dyes Cookie Monster’s Fur?",
+      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/MUPPETS-FINAL-EYES-promo/MUPPETS-FINAL-EYES-promo-articleLarge.jpg",
+      "timestamp": "2026-12-19T08:00:11.000Z",
+      "isTemplated": false
+    },
     {
       "publication": "The New York Times",
       "blueSkyHandle": "nytimes.com",
