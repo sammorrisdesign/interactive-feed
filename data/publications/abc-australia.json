@@ -1,6 +1,14 @@
 {
-  "lastUpdated": "2026-12-17T20:55:26.856Z",
+  "lastUpdated": "2026-12-19T19:43:07.516Z",
   "articles": [
+    {
+      "publication": "ABC Australia",
+      "blueSkyHandle": "news.abc.net.au",
+      "url": "https://www.abc.net.au/news/2026-12-20/the-neighbourhood-effect/107189778",
+      "headline": "The developer built apartments, but the people have made a village",
+      "image": "https://live-production.wcms.abc-cdn.net.au/9f41f53193f20581c22d7a928ee99c53?impolicy=wcms_crop_resize&cropH=800&cropW=1067&xPos=67&yPos=0&width=862&height=647",
+      "timestamp": null
+    },
     {
       "publication": "ABC Australia",
       "blueSkyHandle": "news.abc.net.au",
