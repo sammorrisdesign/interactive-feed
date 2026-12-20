@@ -1,6 +1,13 @@
 {
-  "lastUpdated": "2026-12-19T19:43:11.411Z",
+  "lastUpdated": "2026-12-20T07:33:57.631Z",
   "articles": [
+    {
+      "publication": "FT",
+      "blueSkyHandle": "data.ft.com",
+      "url": "https://ig.ft.com/iran-fightback",
+      "headline": "How Iran fought back",
+      "timestamp": "2026-12-20T05:00:02.000Z"
+    },
     {
       "publication": "The New York Times",
       "blueSkyHandle": "nytimes.com",
