@@ -1,6 +1,42 @@
 {
-  "lastUpdated": "2026-12-19T11:27:13.421Z",
+  "lastUpdated": "2026-12-21T17:31:47.615Z",
   "articles": [
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/21/movies/vote-best-movies-2026.html",
+      "headline": "The Best Movies of 2026: You Decide",
+      "image": "https://static01.nyt.com/images/2026/12/16/movies/vote-best-movies-2026-1797452183447/vote-best-movies-2026-1797452183447-articleLarge.jpg",
+      "timestamp": "2026-12-21T15:15:07.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/21/upshot/garden-of-heroes.html",
+      "headline": "‘This Is Not the Garden of Heroes,’ but It Looks a Lot Like It",
+      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/2026-12-08-garden-of-heroes-index/2026-12-08-garden-of-heroes-index-articleLarge-v3.jpg",
+      "timestamp": "2026-12-21T10:03:13.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/21/opinion/america-income-inequality.html",
+      "headline": "America on Parade",
+      "image": "https://static01.nyt.com/images/2026/12/20/multimedia/2026-10-21-pens-parade-index/2026-10-21-pens-parade-index-articleLarge-v6.jpg",
+      "timestamp": "2026-12-21T10:00:39.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/21/nyregion/nyc-budgeting-affordability-alexander.html",
+      "headline": "How a Public High School Teacher Lives on $86,000 in Greenpoint",
+      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21met-affording-teacher--01-tjwh/21met-affording-teacher--01-tjwh-articleLarge.jpg",
+      "timestamp": "2026-12-21T08:00:15.000Z",
+      "isTemplated": false
+    },
     {
       "publication": "The New York Times",
       "blueSkyHandle": "nytimes.com",

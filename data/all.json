@@ -1,6 +1,64 @@
 {
-  "lastUpdated": "2026-12-21T07:40:15.219Z",
+  "lastUpdated": "2026-12-21T17:31:56.684Z",
   "articles": [
+    {
+      "publication": "Tages-Anzeiger",
+      "url": "https://www.tagesanzeiger.ch/schnee-an-weihnachten-wetterprognose-fuer-ihre-adresse-610111401114",
+      "headline": "Interaktives Tool: Wo gibt es weisse Weihnachten? Hier finden Sie die Prognose für jede Schweizer Adresse",
+      "timestamp": "2026-12-21T16:57:13.000Z"
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/21/movies/vote-best-movies-2026.html",
+      "headline": "The Best Movies of 2026: You Decide",
+      "image": "https://static01.nyt.com/images/2026/12/16/movies/vote-best-movies-2026-1797452183447/vote-best-movies-2026-1797452183447-articleLarge.jpg",
+      "timestamp": "2026-12-21T15:15:07.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/food/ng-interactive/2026/dec/21/eat-the-world-with-feasts-global-flavors",
+      "headline": "Marry-me pie! Cheat’s lasagne! We reveal our 10 most popular recipes",
+      "image": "https://i.guim.co.uk/img/media/8b9dc1d5011860dcff02126e3622836ade98e80e/0_356_3564_2851/master/3564.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=b2525f37e34e064833e770f59a1380b8",
+      "timestamp": "2026-12-21T14:00:39.000Z"
+    },
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/music/ng-interactive/2026/dec/22/best-australian-albums-2026",
+      "headline": "The 19 best Australian albums of 2026",
+      "image": "https://i.guim.co.uk/img/media/059b6a11fca6772ffccb6bfe6687eae904cd054b/0_569_4000_3200/master/4000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=57ceea9e50488545519a48db9f8ea2d1",
+      "timestamp": "2026-12-21T14:00:38.000Z"
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/21/upshot/garden-of-heroes.html",
+      "headline": "‘This Is Not the Garden of Heroes,’ but It Looks a Lot Like It",
+      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/2026-12-08-garden-of-heroes-index/2026-12-08-garden-of-heroes-index-articleLarge-v3.jpg",
+      "timestamp": "2026-12-21T10:03:13.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/21/opinion/america-income-inequality.html",
+      "headline": "America on Parade",
+      "image": "https://static01.nyt.com/images/2026/12/20/multimedia/2026-10-21-pens-parade-index/2026-10-21-pens-parade-index-articleLarge-v6.jpg",
+      "timestamp": "2026-12-21T10:00:39.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/21/nyregion/nyc-budgeting-affordability-alexander.html",
+      "headline": "How a Public High School Teacher Lives on $86,000 in Greenpoint",
+      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21met-affording-teacher--01-tjwh/21met-affording-teacher--01-tjwh-articleLarge.jpg",
+      "timestamp": "2026-12-21T08:00:15.000Z",
+      "isTemplated": false
+    },
     {
       "publication": "FT",
       "blueSkyHandle": "data.ft.com",
@@ -14,6 +72,22 @@
       "headline": "Today in Pictures, Dec 21, 2026",
       "image": "https://cassette.sphdigital.com.sg/image/straitstimes/aefc901ebcc95c4c4c05bb43be3976378e189a3753c48cf95ab227c087773d78?t=og",
       "timestamp": "2026-12-21T05:30:15.000Z"
+    },
+    {
+      "publication": "The Washington Post",
+      "blueSkyHandle": "washingtonpost.com",
+      "url": "https://www.washingtonpost.com/technology/interactive/2026/12/21/record-breaking-surge-data-centers-will-power-up-next-year/",
+      "headline": "Americans voted to stop data centers. See what’s happening instead.",
+      "image": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/IGBJWPIV3FCELHK7UMJRZZLN6M.jpg&w=300",
+      "timestamp": "2026-12-21T00:00:00.000Z"
+    },
+    {
+      "publication": "The Washington Post",
+      "blueSkyHandle": "washingtonpost.com",
+      "url": "https://www.washingtonpost.com/entertainment/movies/interactive/2026/12/21/gen-z-discusses-why-dune-is-its-star-wars/",
+      "headline": "Is ‘Dune’ the ‘Star Wars’ of our time? Gen Z discusses.",
+      "image": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/V65XURJ4CRC3BARCZYNQJTL7CU.jpg&w=300",
+      "timestamp": "2026-12-21T00:00:00.000Z"
     },
     {
       "publication": "San Francisco Chronicle",
@@ -565,6 +639,13 @@
       "timestamp": "2026-12-17T05:19:22.000Z"
     },
     {
+      "publication": "FT",
+      "blueSkyHandle": "data.ft.com",
+      "url": "https://www.ft.com/content/28ebc3ff-3ac8-452a-9825-90651757c501",
+      "headline": "China’s plan to engineer nature",
+      "timestamp": "2026-12-17T00:30:06.000Z"
+    },
+    {
       "publication": "The Washington Post",
       "blueSkyHandle": "washingtonpost.com",
       "url": "https://www.washingtonpost.com/politics/interactive/2026/12/17/how-every-house-member-voted-override-trumps-veto-epstein-bill/",
@@ -820,6 +901,13 @@
       "headline": "‘I shielded her with my love in the midst of terror’: a horrifying eight minutes at Bondi beach changed Australia for ever",
       "image": "https://i.guim.co.uk/img/media/9def499df766db1fa0e63367ac73ef6bd2dd1c93/0_0_5115_4092/master/5115.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=76d6f93a77a8ed67414c494284616675",
       "timestamp": "2026-12-13T06:00:03.000Z"
+    },
+    {
+      "publication": "FT",
+      "blueSkyHandle": "data.ft.com",
+      "url": "https://www.ft.com/content/f94c9738-82b4-4f29-80db-116f5a722e06",
+      "headline": "AI boom drives record rise in computer prices",
+      "timestamp": "2026-12-13T05:00:09.000Z"
     },
     {
       "publication": "San Francisco Chronicle",
