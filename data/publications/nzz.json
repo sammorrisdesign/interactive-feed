@@ -1,6 +1,14 @@
 {
-  "lastUpdated": "2026-12-15T11:08:22.866Z",
+  "lastUpdated": "2026-12-22T06:30:35.596Z",
   "articles": [
+    {
+      "publication": "NZZ",
+      "blueSkyHandle": "nzz.ch",
+      "url": "https://www.nzz.ch/visuals/haetten-80-sekunden-gereicht-eine-rekonstruktion-der-jahrhundert-katastrophe-in-crans-montana-ld.10086406",
+      "headline": "Hätten 80 Sekunden gereicht? Eine Rekonstruktion der Jahrhundertkatastrophe in Crans-Montana",
+      "image": "https://img-msp-prod.nzz.ch/2026/12/18/ca40abeb-6301-4908-8d6e-b769e8bc208d.jpg?width=1200&height=675&fit=bounds&quality=75&auto=webp&crop=5760,3240,x0,y0&wmark=nzz",
+      "timestamp": "2026-12-22T04:30:00.000Z"
+    },
     {
       "publication": "NZZ",
       "blueSkyHandle": "nzz.ch",
