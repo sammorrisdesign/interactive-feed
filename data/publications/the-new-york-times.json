@@ -1,6 +1,23 @@
 {
-  "lastUpdated": "2026-12-22T06:30:35.678Z",
+  "lastUpdated": "2026-12-22T14:30:52.030Z",
   "articles": [
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/22/us/trump-pardons-clemency-commutations.html",
+      "headline": "How Trump Reshaped Who Gets Clemency",
+      "image": "https://static01.nyt.com/images/2026/12/21/us/pardons-promos-2026-12-01-pardons/pardons-promos-2026-12-01-pardons-articleLarge-v2.jpg",
+      "timestamp": "2026-12-22T10:02:31.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-16/",
+      "headline": "NFL Week 16 Power Rankings: You decide",
+      "image": "https://static01.nyt.com/athletic/uploads/wp/2026/11/10160226/NFL_PowerRankings_Promo-W16.png",
+      "timestamp": "2026-12-22T10:30:50.000Z"
+    },
     {
       "publication": "The New York Times",
       "blueSkyHandle": "nytimes.com",
