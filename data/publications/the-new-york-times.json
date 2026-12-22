@@ -1,6 +1,15 @@
 {
-  "lastUpdated": "2026-12-21T17:31:47.615Z",
+  "lastUpdated": "2026-12-22T00:00:25.931Z",
   "articles": [
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/21/us/year-in-graphics-2026.html",
+      "headline": "2026: The Year in Visual Stories and Graphics",
+      "image": "https://static01.nyt.com/images/2026/12/19/us/year-in-graphics-2026-1796749665758/year-in-graphics-2026-1796749665758-articleLarge-v5.jpg",
+      "timestamp": "2026-12-21T21:20:41.000Z",
+      "isTemplated": false
+    },
     {
       "publication": "The New York Times",
       "blueSkyHandle": "nytimes.com",
