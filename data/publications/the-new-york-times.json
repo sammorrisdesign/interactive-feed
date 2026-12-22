@@ -1,6 +1,14 @@
 {
-  "lastUpdated": "2026-12-22T14:30:52.030Z",
+  "lastUpdated": "2026-12-22T20:40:18.516Z",
   "articles": [
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/22/weather/white-christmas-2026.html",
+      "headline": "White Christmas: See If Your City Is Forecast for Snow",
+      "image": "https://static01.nyt.com/images/2026/12/21/us/21WEA-holidayforecast/21WEA-holidayforecast-articleLarge.jpg",
+      "timestamp": "2026-12-22T16:42:32.000Z"
+    },
     {
       "publication": "The New York Times",
       "blueSkyHandle": "nytimes.com",

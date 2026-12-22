@@ -1,6 +1,14 @@
 {
-  "lastUpdated": "2026-12-19T19:43:07.516Z",
+  "lastUpdated": "2026-12-22T20:40:13.623Z",
   "articles": [
+    {
+      "publication": "ABC Australia",
+      "blueSkyHandle": "news.abc.net.au",
+      "url": "https://www.abc.net.au/news/2026-12-23/scam-kill-the-customers-australia-philippines/107457366",
+      "headline": "How a scammer turned undercover informant",
+      "image": "https://live-production.wcms.abc-cdn.net.au/6aafe88220cba863075d7a1873d9b028?impolicy=wcms_crop_resize&cropH=1200&cropW=1600&xPos=200&yPos=0&width=862&height=647",
+      "timestamp": null
+    },
     {
       "publication": "ABC Australia",
       "blueSkyHandle": "news.abc.net.au",

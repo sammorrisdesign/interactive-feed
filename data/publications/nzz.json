@@ -1,6 +1,14 @@
 {
-  "lastUpdated": "2026-12-22T06:30:35.596Z",
+  "lastUpdated": "2026-12-22T20:40:14.909Z",
   "articles": [
+    {
+      "publication": "NZZ",
+      "blueSkyHandle": "nzz.ch",
+      "url": "https://www.nzz.ch/visuals/netanyahu-ruft-zum-sturz-der-regierung-auf-doch-wie-gross-sind-die-proteste-wirklich-ld.10098659",
+      "headline": "Netanyahu ruft zum Sturz der Regierung auf. Doch wie gross sind die Proteste wirklich?",
+      "image": "https://img-msp-prod.nzz.ch/2026/12/22/69e5c9de-77cc-43fb-94fa-1c02ed1c3036.jpg?width=1200&height=674&fit=bounds&quality=75&auto=webp&crop=2200,1237,x0,y0&wmark=nzz",
+      "timestamp": "2026-12-22T15:29:34.000Z"
+    },
     {
       "publication": "NZZ",
       "blueSkyHandle": "nzz.ch",
