@@ -1,6 +1,22 @@
 {
-  "lastUpdated": "2026-12-23T20:26:43.151Z",
+  "lastUpdated": "2026-12-24T07:00:24.341Z",
   "articles": [
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/athletic/interactive/english-premier-league-projections-2026/scores-schedule-win-probabilities/",
+      "headline": "Premier League 2026-27: Schedule and games projections",
+      "image": "https://static01.nyt.com/athletic/uploads/wp/2026/12/23170422/EPL_ScheduleAndMatchProjections-1-1024x683.jpg",
+      "timestamp": "2026-12-24T01:05:20.000Z"
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/athletic/interactive/english-premier-league-projections-2026/",
+      "headline": "Premier League 2026-27: Latest projections for every team",
+      "image": "https://static01.nyt.com/athletic/uploads/wp/2026/12/23122047/EPL_Forecast-1024x683.jpg",
+      "timestamp": "2026-12-24T01:01:55.000Z"
+    },
     {
       "publication": "The New York Times",
       "blueSkyHandle": "nytimes.com",
