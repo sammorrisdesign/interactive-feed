@@ -1,6 +1,46 @@
 {
-  "lastUpdated": "2026-12-24T07:00:24.341Z",
+  "lastUpdated": "2026-12-24T14:46:15.085Z",
   "articles": [
+    {
+      "publication": "The Straits Times",
+      "url": "https://www.straitstimes.com/multimedia/bus-rampage-what-we-know-so-far",
+      "headline": "Bus rampage in S’pore: What we know so far",
+      "image": "https://www.straitstimes.com/multimedia/graphics/assets/facebook_images/2026/12/bus-rampage/bus-rampage.jpg",
+      "timestamp": "2026-12-24T10:42:48.000Z"
+    },
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/world/ng-interactive/2026/dec/24/shelter-water-health-food-security-disaster-data-israel-aid-gaza",
+      "headline": "Israeli military data shows it has held back vital aid to Gaza in breach of Trump plan",
+      "image": "https://i.guim.co.uk/img/media/c1da532ef7528780d67a6727b100da5977757b2a/480_0_4800_3840/master/4800.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=5492a3e75aa069eacbddfb9910532e14",
+      "timestamp": "2026-12-24T10:28:57.000Z"
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/24/travel/things-to-do-madrid.html",
+      "headline": "36 Hours in Madrid: Things to Do and See",
+      "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24trav-hours-madrid-mzqj/24trav-hours-madrid-mzqj-articleLarge.jpg",
+      "timestamp": "2026-12-24T10:03:16.000Z"
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/24/us/trump-white-house-ballroom-east-wing-bunker-security.html",
+      "headline": "Trump’s Ballroom Project Exposed Closely Guarded White House Secrets",
+      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/2026-12-03-ballroom-bunker-index/2026-12-03-ballroom-bunker-index-articleLarge-v3.jpg",
+      "timestamp": "2026-12-24T10:02:57.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/athletic/interactive/notable-sports-moments-faces-quiz-2026/",
+      "headline": "Can you put a face to 2026’s notable sports moments?",
+      "image": "https://static01.nyt.com/athletic/uploads/wp/2026/12/23184407/1223_FacesQuiz-Promo-1.png",
+      "timestamp": "2026-12-24T10:00:07.000Z"
+    },
     {
       "publication": "The New York Times",
       "blueSkyHandle": "nytimes.com",
@@ -16,6 +56,14 @@
       "headline": "Premier League 2026-27: Latest projections for every team",
       "image": "https://static01.nyt.com/athletic/uploads/wp/2026/12/23122047/EPL_Forecast-1024x683.jpg",
       "timestamp": "2026-12-24T01:01:55.000Z"
+    },
+    {
+      "publication": "The Washington Post",
+      "blueSkyHandle": "washingtonpost.com",
+      "url": "https://www.washingtonpost.com/dc-md-va/interactive/2026/12/24/look-nativity-scene-that-people-waited-more-than-an-hour-see/",
+      "headline": "A look at the Nativity scene that people waited more than an hour to see",
+      "image": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/UZWWQBIR7MRPGET6QXQ4KHTLVE.JPG&w=300",
+      "timestamp": "2026-12-24T00:00:00.000Z"
     },
     {
       "publication": "The New York Times",
