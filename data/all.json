@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T07:22:01.967Z",
+  "lastUpdated": "2026-12-25T14:59:57.974Z",
   "articles": [
     {
       "publication": "CNN",
@@ -8,6 +8,30 @@
       "headline": "CNN's Year in Review News Quiz: 2026",
       "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:dzezcmpb3fhcpns4n4xm4ur5/bafkreiavtfmf5nki5cxi5sbm6vbieak47na6f2kprgady5ai5my2kfqdtm",
       "timestamp": "2026-12-25T02:00:07.809Z"
+    },
+    {
+      "publication": "The Washington Post",
+      "blueSkyHandle": "washingtonpost.com",
+      "url": "https://www.washingtonpost.com/dc-md-va/interactive/2026/12/25/holiday-wreath-designs-can-bring-personality-home-front-door/",
+      "headline": "Capturing the holiday spirit, one door wreath at a time",
+      "image": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/PZ2TUK4FSFGSTKKNIRNFIDOEDQ.jpg&w=300",
+      "timestamp": "2026-12-25T00:00:00.000Z"
+    },
+    {
+      "publication": "The Washington Post",
+      "blueSkyHandle": "washingtonpost.com",
+      "url": "https://www.washingtonpost.com/style/interactive/2026/12/25/tis-season-some-christmas-tree-dust/",
+      "headline": "A dusting of Christmas",
+      "image": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/SCSZ4K4NKYIIGK6ACC6IRWHSRU.JPG&w=300",
+      "timestamp": "2026-12-25T00:00:00.000Z"
+    },
+    {
+      "publication": "The Washington Post",
+      "blueSkyHandle": "washingtonpost.com",
+      "url": "https://www.washingtonpost.com/lifestyle/interactive/2026/12/25/want-be-more-hopeful-2027-choose-nudge-word-set-tone/",
+      "headline": "Want to be more hopeful in 2027? Choose a nudge word to set the tone.",
+      "image": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/NH6OKDOYJNGD3D55W5CGEXW4AM.jpg&w=300",
+      "timestamp": "2026-12-25T00:00:00.000Z"
     },
     {
       "publication": "The New York Times",
