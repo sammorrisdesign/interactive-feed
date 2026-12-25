@@ -1,6 +1,14 @@
 {
-  "lastUpdated": "2026-12-24T20:27:45.426Z",
+  "lastUpdated": "2026-12-25T07:22:01.967Z",
   "articles": [
+    {
+      "publication": "CNN",
+      "blueSkyHandle": "cnn.com",
+      "url": "https://www.cnn.com/interactive/2026/12/us/cnn-5-things-news-quiz-year-in-review-2026-sec/",
+      "headline": "CNN's Year in Review News Quiz: 2026",
+      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:dzezcmpb3fhcpns4n4xm4ur5/bafkreiavtfmf5nki5cxi5sbm6vbieak47na6f2kprgady5ai5my2kfqdtm",
+      "timestamp": "2026-12-25T02:00:07.809Z"
+    },
     {
       "publication": "The New York Times",
       "blueSkyHandle": "nytimes.com",
