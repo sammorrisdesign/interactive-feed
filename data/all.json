@@ -1,6 +1,14 @@
 {
-  "lastUpdated": "2026-12-25T20:28:54.555Z",
+  "lastUpdated": "2026-12-26T22:37:20.732Z",
   "articles": [
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/culture/ng-interactive/2026/dec/27/the-21-best-theatre-musicals-dance-and-opera-shows-in-australia-in-2026",
+      "headline": "The 21 best theatre, musicals, dance and opera shows in Australia in 2026",
+      "image": "https://i.guim.co.uk/img/media/7a42daa520112834e9f1555a4bfa7d9a28998da2/0_392_4000_3200/master/4000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c891035c4dedb6715471387662433213",
+      "timestamp": "2026-12-26T19:00:31.000Z"
+    },
     {
       "publication": "The New York Times",
       "blueSkyHandle": "nytimes.com",
