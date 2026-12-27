@@ -1,6 +1,14 @@
 {
-  "lastUpdated": "2026-12-26T22:37:19.553Z",
+  "lastUpdated": "2026-12-27T16:27:48.452Z",
   "articles": [
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not",
+      "headline": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
+      "image": "https://i.guim.co.uk/img/media/8c2cad3fdda13e7f7e998f58c8f4c8bea56dd5f6/0_238_2400_1919/master/2400.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=d6ce60f0e7bdbe8911b4a2d359c3dcf8",
+      "timestamp": "2026-12-27T14:00:53.000Z"
+    },
     {
       "publication": "The Guardian",
       "blueSkyHandle": "theguardian.com",

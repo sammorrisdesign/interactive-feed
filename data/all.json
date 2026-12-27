@@ -1,6 +1,22 @@
 {
-  "lastUpdated": "2026-12-26T22:37:20.732Z",
+  "lastUpdated": "2026-12-27T16:27:50.420Z",
   "articles": [
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not",
+      "headline": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
+      "image": "https://i.guim.co.uk/img/media/8c2cad3fdda13e7f7e998f58c8f4c8bea56dd5f6/0_238_2400_1919/master/2400.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=d6ce60f0e7bdbe8911b4a2d359c3dcf8",
+      "timestamp": "2026-12-27T14:00:53.000Z"
+    },
+    {
+      "publication": "The Washington Post",
+      "blueSkyHandle": "washingtonpost.com",
+      "url": "https://www.washingtonpost.com/obituaries/interactive/2026/12/27/nurse-reagan-an-abuelo-his-students-year-intimate-obituaries/",
+      "headline": "A nurse to Reagan. An abuelo to his students. A year in intimate obituaries.",
+      "image": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/AT74NQUKUNDWTL3MFE5LYG5YOE.jpg&w=300",
+      "timestamp": "2026-12-27T00:00:00.000Z"
+    },
     {
       "publication": "The Guardian",
       "blueSkyHandle": "theguardian.com",
