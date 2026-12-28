@@ -1,6 +1,43 @@
 {
-  "lastUpdated": "2026-12-28T07:41:33.054Z",
+  "lastUpdated": "2026-12-28T18:30:21.141Z",
   "articles": [
+    {
+      "publication": "Tages-Anzeiger",
+      "url": "https://www.tagesanzeiger.ch/lohnrechner-schweiz-so-fair-ist-ihr-lohn-im-beruf-126220840759",
+      "headline": "Interaktives Tool: Verdienen Sie genug? Finden Sie es mit unserem Lohnrechner heraus",
+      "timestamp": "2026-12-28T15:48:14.000Z"
+    },
+    {
+      "publication": "SRF",
+      "url": "https://www.srf.ch/news/schweiz/125-jahre-sbb-bitte-einsteigen-interaktiv-durch-125-jahre-sbb-wagen-geschichte",
+      "headline": "125 Jahre SBB – Bitte einsteigen! Interaktiv durch 125 Jahre SBB-Wagen-Geschichte",
+      "image": "https://www.srf.ch/static/cms/images/branded_srf_news/422c39.jpg",
+      "timestamp": "2026-12-28T10:30:40.000Z"
+    },
+    {
+      "publication": "The Philadelphia Inquirer",
+      "blueSkyHandle": "inquirer.com",
+      "url": "https://inquirer.com/business/tourism/inq2/indego-bike-biggest-summer-2026-america-250-world-cup-20261221.html",
+      "headline": "Philadelphia’s bike-share program Indego had its biggest summer yet. America 250 tourism was a big reason why.",
+      "image": "https://cloudfront-us-east-1.images.arcpublishing.com/pmn/7JDQNOCMFFA23FJD6A2Y7QFBA4.png",
+      "timestamp": "2026-12-28T10:01:00.000Z"
+    },
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/28/mens-transfer-window-january-2027-all-deals-from-europes-top-five-leagues",
+      "headline": "Men’s transfer window January 2027: all deals from Europe’s top five leagues",
+      "image": "https://i.guim.co.uk/img/media/e68959b0f02559d4cd8ed8dcc019cef86482f673/0_0_4915_3932/master/4915.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=6abfa33d81c8c5cd27495cd2e57d6248",
+      "timestamp": "2026-12-28T10:00:19.000Z"
+    },
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/28/womens-transfer-window-january-2027-all-deals-from-worlds-top-six-leagues",
+      "headline": "Women’s transfer window January 2027: all deals from world’s top six leagues",
+      "image": "https://i.guim.co.uk/img/media/c7eb9b4e8179363b07f75f5c94299378ad16566c/0_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=1e7077a3bdd8d524806786d7b283a049",
+      "timestamp": "2026-12-28T10:00:16.000Z"
+    },
     {
       "publication": "The Straits Times",
       "url": "https://www.straitstimes.com/multimedia/photos/today-in-pictures-28-dec-2026",
