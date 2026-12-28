@@ -1,6 +1,29 @@
 {
-  "lastUpdated": "2026-12-28T00:32:47.434Z",
+  "lastUpdated": "2026-12-28T07:41:33.054Z",
   "articles": [
+    {
+      "publication": "The Straits Times",
+      "url": "https://www.straitstimes.com/multimedia/photos/today-in-pictures-28-dec-2026",
+      "headline": "Today in Pictures, 28 Dec, 2026",
+      "image": "https://cassette.sphdigital.com.sg/image/straitstimes/7c5217fd60847c64c358a91b2e8adf25cbb231dbdf435a5ab48f37ec8cd5b168?t=og",
+      "timestamp": "2026-12-28T04:59:34.000Z"
+    },
+    {
+      "publication": "NZZ",
+      "blueSkyHandle": "nzz.ch",
+      "url": "https://www.nzz.ch/visuals/lohnt-es-sich-fuer-sie-in-die-schweiz-auszuwandern-ld.10098568",
+      "headline": "Lohnt es sich für Sie, in die Schweiz auszuwandern?",
+      "image": "https://img-msp-prod.nzz.ch/2026/12/23/fe3e05f4-d28e-41c3-a816-d056245885af.jpg?width=1200&height=675&fit=bounds&quality=75&auto=webp&crop=3840,2160,x0,y360&wmark=nzz",
+      "timestamp": "2026-12-28T04:30:00.000Z"
+    },
+    {
+      "publication": "Reuters",
+      "blueSkyHandle": "reuters.com",
+      "url": "https://www.reuters.com/world/asia-pacific/how-mount-fuji-eruption-could-paralyse-tokyo-2026-12-28/",
+      "headline": "How a Mount Fuji eruption could paralyse Tokyo",
+      "image": "https://www.reuters.com/resizer/v2/66JL3HFFJZEXLPNFTZ6BLSXZLA.jpg?auth=b6bde1a138cf7b4fa5b9e5841760d1fbdaa3d0ab12a802d4acf44c0ad3077729&width=1200&quality=80",
+      "timestamp": "2026-12-28T01:16:38.138Z"
+    },
     {
       "publication": "The New York Times",
       "blueSkyHandle": "nytimes.com",
