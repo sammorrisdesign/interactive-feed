@@ -1,6 +1,15 @@
 {
-  "lastUpdated": "2026-12-28T18:30:21.141Z",
+  "lastUpdated": "2026-12-29T02:03:26.837Z",
   "articles": [
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/weather/atmospheric-river-storm-map-california-oregon-washington.html",
+      "headline": "Track the Latest Atmospheric River to Hit the West Coast",
+      "image": "https://static01.nyt.com/images/2024/01/30/us/2024-01-26-atmospheric-river-embed-index/2024-01-26-atmospheric-river-embed-index-articleLarge-v838.jpg",
+      "timestamp": "2026-12-28T21:41:16.000Z",
+      "isTemplated": false
+    },
     {
       "publication": "Tages-Anzeiger",
       "url": "https://www.tagesanzeiger.ch/lohnrechner-schweiz-so-fair-ist-ihr-lohn-im-beruf-126220840759",
