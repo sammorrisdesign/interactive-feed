@@ -1,6 +1,46 @@
 {
-  "lastUpdated": "2026-12-29T02:03:26.837Z",
+  "lastUpdated": "2026-12-29T09:51:38.122Z",
   "articles": [
+    {
+      "publication": "Reuters",
+      "blueSkyHandle": "reuters.com",
+      "url": "https://www.reuters.com/world/2026-graphics-visual-stories-sticker-edition-2026-12-29/",
+      "headline": "2026 in graphics and visual stories: Sticker edition",
+      "image": "https://www.reuters.com/resizer/v2/CVQNFQUBVJDFVMPVGZFDGZWTWI.png?auth=d7b3186f2472c75339ba4fd323f76e4cd3ed03313bcddd126245306ef2c5be4b&width=1200&quality=80",
+      "timestamp": "2026-12-29T09:32:33.125Z"
+    },
+    {
+      "publication": "The Straits Times",
+      "url": "https://www.straitstimes.com/multimedia/photos/today-in-pictures-dec-29-2026",
+      "headline": "Today in Pictures, Dec 29, 2026",
+      "image": "https://cassette.sphdigital.com.sg/image/straitstimes/63c9a7b84e913b4c6aa3a8ea5fac8bad74d71c391be0c1a5a4c5857fe67050bf?t=og",
+      "timestamp": "2026-12-29T05:03:43.000Z"
+    },
+    {
+      "publication": "FT",
+      "blueSkyHandle": "data.ft.com",
+      "url": "https://www.ft.com/content/9e955f9b-6b0c-4aa0-9301-40aed1784490",
+      "headline": "Charts of the Year 2026",
+      "timestamp": "2026-12-29T05:00:12.000Z"
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/28/upshot/ncpc-trump-projects-timeline.html",
+      "headline": "Trump Is Racing to Greenlight Construction Projects Before January",
+      "image": "https://static01.nyt.com/images/2026/12/27/multimedia/2026-12-08-ncpc-timeline-index/2026-12-08-ncpc-timeline-index-articleLarge-v6.png",
+      "timestamp": "2026-12-29T03:18:40.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/28/us/politics/iran-war-trump-us-missteps.html",
+      "headline": "Secrecy. Chaos. Retreat. Inside the Opening of Trump’s War in Iran.",
+      "image": "https://static01.nyt.com/images/2026/12/27/multimedia/2026-11-29-iran-rush-to-war-index/2026-11-29-iran-rush-to-war-index-articleLarge.jpg",
+      "timestamp": "2026-12-29T02:19:56.000Z",
+      "isTemplated": false
+    },
     {
       "publication": "The New York Times",
       "blueSkyHandle": "nytimes.com",
@@ -46,6 +86,13 @@
       "headline": "Women’s transfer window January 2027: all deals from world’s top six leagues",
       "image": "https://i.guim.co.uk/img/media/c7eb9b4e8179363b07f75f5c94299378ad16566c/0_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=1e7077a3bdd8d524806786d7b283a049",
       "timestamp": "2026-12-28T10:00:16.000Z"
+    },
+    {
+      "publication": "FT",
+      "blueSkyHandle": "data.ft.com",
+      "url": "https://www.ft.com/content/5266486a-b26c-4ea6-8478-fa89359d4866",
+      "headline": "The silent epidemic unleashed by heat",
+      "timestamp": "2026-12-28T05:00:12.000Z"
     },
     {
       "publication": "The Straits Times",
@@ -102,6 +149,13 @@
       "headline": "The 21 best theatre, musicals, dance and opera shows in Australia in 2026",
       "image": "https://i.guim.co.uk/img/media/7a42daa520112834e9f1555a4bfa7d9a28998da2/0_392_4000_3200/master/4000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c891035c4dedb6715471387662433213",
       "timestamp": "2026-12-26T19:00:31.000Z"
+    },
+    {
+      "publication": "FT",
+      "blueSkyHandle": "data.ft.com",
+      "url": "https://www.ft.com/content/895989dd-1629-40e1-915b-329ff8c81bda",
+      "headline": "The noisiest London Underground journeys, measured",
+      "timestamp": "2026-12-26T05:00:10.000Z"
     },
     {
       "publication": "The New York Times",
@@ -284,6 +338,20 @@
       "timestamp": "2026-12-23T05:23:13.000Z"
     },
     {
+      "publication": "FT",
+      "blueSkyHandle": "data.ft.com",
+      "url": "https://www.ft.com/content/9c5caedc-cac6-44b8-bd66-176f82ecbafd",
+      "headline": "The stock market winners and losers of 2026",
+      "timestamp": "2026-12-23T05:00:13.000Z"
+    },
+    {
+      "publication": "FT",
+      "blueSkyHandle": "data.ft.com",
+      "url": "https://www.ft.com/content/eb962b8c-4aff-4a61-b6ba-38376061ff4d",
+      "headline": "Why it takes 36 months to build a Patriot interceptor",
+      "timestamp": "2026-12-23T05:00:04.000Z"
+    },
+    {
       "publication": "The Washington Post",
       "blueSkyHandle": "washingtonpost.com",
       "url": "https://www.washingtonpost.com/climate-environment/interactive/2026/12/23/how-global-heat-2027-could-preview-temperatures-expected-2035/",
@@ -364,6 +432,20 @@
       "headline": "Today in Pictures, 22 Dec, 2026",
       "image": "https://cassette.sphdigital.com.sg/image/straitstimes/577fdf7b82e0d3109794418e481569bfb5553723d272802e760a1554e87e9018?t=og",
       "timestamp": "2026-12-22T08:16:20.000Z"
+    },
+    {
+      "publication": "FT",
+      "blueSkyHandle": "data.ft.com",
+      "url": "https://www.ft.com/content/875f9e9e-29fd-4c92-921d-8ea18ccd655f",
+      "headline": "The age of the luxury superfake",
+      "timestamp": "2026-12-22T05:00:05.000Z"
+    },
+    {
+      "publication": "FT",
+      "blueSkyHandle": "data.ft.com",
+      "url": "https://www.ft.com/content/825e2460-83eb-4091-ad58-23ea8f1a6c26",
+      "headline": "How China is manufacturing a new world order",
+      "timestamp": "2026-12-22T05:00:05.000Z"
     },
     {
       "publication": "NZZ",
@@ -541,6 +623,13 @@
       "headline": "Heigh ho or hell no! Guardian critics on the UK’s Christmas and New Year film releases",
       "image": "https://i.guim.co.uk/img/media/251679195a22460f4c678caf4a425963bdc562e9/928_0_2615_2092/master/2615.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2f54fb460b90d9269f6fdfcc7bd6116e",
       "timestamp": "2026-12-19T06:00:32.000Z"
+    },
+    {
+      "publication": "FT",
+      "blueSkyHandle": "data.ft.com",
+      "url": "https://www.ft.com/content/c8957bce-8be5-4fad-8567-1c4384f098da",
+      "headline": "How AI is warping the job market for software developers",
+      "timestamp": "2026-12-19T05:00:13.000Z"
     },
     {
       "publication": "The New York Times",

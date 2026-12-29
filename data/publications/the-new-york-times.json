@@ -1,6 +1,24 @@
 {
-  "lastUpdated": "2026-12-29T02:03:25.690Z",
+  "lastUpdated": "2026-12-29T09:51:29.902Z",
   "articles": [
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/28/upshot/ncpc-trump-projects-timeline.html",
+      "headline": "Trump Is Racing to Greenlight Construction Projects Before January",
+      "image": "https://static01.nyt.com/images/2026/12/27/multimedia/2026-12-08-ncpc-timeline-index/2026-12-08-ncpc-timeline-index-articleLarge-v6.png",
+      "timestamp": "2026-12-29T03:18:40.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/28/us/politics/iran-war-trump-us-missteps.html",
+      "headline": "Secrecy. Chaos. Retreat. Inside the Opening of Trump’s War in Iran.",
+      "image": "https://static01.nyt.com/images/2026/12/27/multimedia/2026-11-29-iran-rush-to-war-index/2026-11-29-iran-rush-to-war-index-articleLarge.jpg",
+      "timestamp": "2026-12-29T02:19:56.000Z",
+      "isTemplated": false
+    },
     {
       "publication": "The New York Times",
       "blueSkyHandle": "nytimes.com",
