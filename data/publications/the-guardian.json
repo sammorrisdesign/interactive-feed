@@ -1,6 +1,30 @@
 {
-  "lastUpdated": "2026-12-28T18:30:15.916Z",
+  "lastUpdated": "2026-12-29T17:41:34.636Z",
   "articles": [
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/29/california-highway-1-pacific-ocean-future-climate",
+      "headline": "California’s most scenic highway is crumbling into the Pacific. Can it survive?",
+      "image": "https://i.guim.co.uk/img/media/d6f36188581996d339cb74a3e190b22970b1d04b/976_0_3704_2964/master/3704.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=921cf7d503b063a1f32f26cf71ac02c4",
+      "timestamp": "2026-12-29T16:00:04.000Z"
+    },
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/australia-news/ng-interactive/2026/dec/30/beekeeping-varroa-mite-outbreak-australia-farming-food-security",
+      "headline": "‘This crisis is real’: how a heartbreaking blow to beekeeping threatens Australia’s food security",
+      "image": "https://i.guim.co.uk/img/media/d6dcf7a7f5f41b6b14d08274fb74f632ad18f0e1/679_0_5395_4315/master/5395.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=342064837e102a7d68937bbbbdb51849",
+      "timestamp": "2026-12-29T14:00:56.000Z"
+    },
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/29/american-consumers-squeezed",
+      "headline": "‘Attacked from all sides’: inside the pricing tactics that betray American consumers",
+      "image": "https://i.guim.co.uk/img/media/2204df87d816a4b71e98ddc3422c947fb985fa75/0_522_2400_1919/master/2400.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=157e7950bacfc9f350d57ff70fc57a5b",
+      "timestamp": "2026-12-29T14:00:54.000Z"
+    },
     {
       "publication": "The Guardian",
       "blueSkyHandle": "theguardian.com",
