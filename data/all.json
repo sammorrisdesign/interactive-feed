@@ -1,6 +1,51 @@
 {
-  "lastUpdated": "2026-12-29T17:41:41.964Z",
+  "lastUpdated": "2026-12-30T11:31:19.215Z",
   "articles": [
+    {
+      "publication": "SRF",
+      "url": "https://www.srf.ch/news/schweiz/generationen-rechner-rekordtiefe-geburtenrate-1000-urgrosseltern-nur-262-urenkel",
+      "headline": "Generationen-Rechner – Rekordtiefe Geburtenrate: 1000 Urgrosseltern, nur 262 Urenkel",
+      "image": "https://www.srf.ch/static/cms/images/branded_srf_news/9ac187.jpg",
+      "timestamp": "2026-12-30T10:42:12.000Z"
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/30/nyregion/renita-edmond-empire-state-building-ambassador.html",
+      "headline": "Who is the ‘Guardian Angel’ of the Empire State Building?",
+      "image": "https://static01.nyt.com/images/2026/12/28/multimedia/empire-final-ja-promo/empire-final-ja-promo-articleLarge-v3.jpg",
+      "timestamp": "2026-12-30T08:00:13.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "Reuters",
+      "blueSkyHandle": "reuters.com",
+      "url": "https://www.reuters.com/world/europe/war-ukraine-goes-underground-2026-12-30/",
+      "headline": "The war in Ukraine goes underground",
+      "image": "https://www.reuters.com/resizer/v2/D72JVVZTWRBUTFVPGVIYNSW6KE.jpg?auth=aa16e9d967d842b8d1f3d87bd9ac40b93f1f88a62e4b59830149385d5d2fdbf0&width=1200&quality=80",
+      "timestamp": "2026-12-30T06:08:08.383Z"
+    },
+    {
+      "publication": "The Straits Times",
+      "url": "https://www.straitstimes.com/multimedia/photos/today-in-pictures-dec-30-2026",
+      "headline": "Today in Pictures, Dec 30, 2026",
+      "timestamp": "2026-12-30T05:06:26.000Z"
+    },
+    {
+      "publication": "FT",
+      "blueSkyHandle": "data.ft.com",
+      "url": "https://www.ft.com/content/2deac32a-b12d-4577-84ec-f5a3d7fa9c9e",
+      "headline": "Big Tech’s thirst for water",
+      "timestamp": "2026-12-30T05:00:07.000Z"
+    },
+    {
+      "publication": "The Washington Post",
+      "blueSkyHandle": "washingtonpost.com",
+      "url": "https://www.washingtonpost.com/national-security/interactive/2026/12/30/inside-trumps-deceptive-war-iran/",
+      "headline": "Inside Trump’s deceptive war on Iran",
+      "image": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/T7CONETI2BCEFA2NXSW4XZK474.jpg&w=300",
+      "timestamp": "2026-12-30T00:00:00.000Z"
+    },
     {
       "publication": "The Guardian",
       "blueSkyHandle": "theguardian.com",
