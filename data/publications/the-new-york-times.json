@@ -1,6 +1,15 @@
 {
-  "lastUpdated": "2026-12-30T11:31:14.728Z",
+  "lastUpdated": "2026-12-30T18:59:53.902Z",
   "articles": [
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/30/world/americas/cuba-leaders-castro-trump.html",
+      "headline": "The U.S. Wants Cuba’s Leaders Out. It Has No Clear Replacement.",
+      "image": "https://static01.nyt.com/images/2026/12/29/multimedia/2026-12-29-cuba-leaders-index/2026-12-29-cuba-leaders-index-articleLarge-v18.jpg",
+      "timestamp": "2026-12-30T16:41:08.000Z",
+      "isTemplated": false
+    },
     {
       "publication": "The New York Times",
       "blueSkyHandle": "nytimes.com",
