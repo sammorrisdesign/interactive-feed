@@ -1,6 +1,14 @@
 {
-  "lastUpdated": "2026-12-28T07:41:30.131Z",
+  "lastUpdated": "2026-12-31T07:01:34.403Z",
   "articles": [
+    {
+      "publication": "NZZ",
+      "blueSkyHandle": "nzz.ch",
+      "url": "https://www.nzz.ch/visuals/die-deutsche-regierung-versprach-entlastung-welche-minister-liefern-und-welche-nicht-ld.10100311",
+      "headline": "Die deutsche Regierung versprach Entlastung – welche Minister liefern und welche nicht",
+      "image": "https://img-msp-prod.nzz.ch/2026/12/23/679610a8-82e5-473e-a426-aba2a3e907e3.png?width=1200&height=674&fit=bounds&quality=75&auto=webp&crop=1801,1013,x0,y153&wmark=nzz",
+      "timestamp": "2026-12-31T04:30:00.000Z"
+    },
     {
       "publication": "NZZ",
       "blueSkyHandle": "nzz.ch",

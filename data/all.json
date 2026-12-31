@@ -1,6 +1,23 @@
 {
-  "lastUpdated": "2026-12-31T00:24:12.314Z",
+  "lastUpdated": "2026-12-31T07:01:36.970Z",
   "articles": [
+    {
+      "publication": "NZZ",
+      "blueSkyHandle": "nzz.ch",
+      "url": "https://www.nzz.ch/visuals/die-deutsche-regierung-versprach-entlastung-welche-minister-liefern-und-welche-nicht-ld.10100311",
+      "headline": "Die deutsche Regierung versprach Entlastung – welche Minister liefern und welche nicht",
+      "image": "https://img-msp-prod.nzz.ch/2026/12/23/679610a8-82e5-473e-a426-aba2a3e907e3.png?width=1200&height=674&fit=bounds&quality=75&auto=webp&crop=1801,1013,x0,y153&wmark=nzz",
+      "timestamp": "2026-12-31T04:30:00.000Z"
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/30/magazine/new-years-y2k-hewlett-packard.html",
+      "headline": "‘What If the World Starts Falling Apart?’: Inside a Tech War Room on Y2K",
+      "image": "https://static01.nyt.com/images/2026/12/21/magazine/mag-wtwt-y2k/mag-wtwt-y2k-articleLarge-v4.jpg",
+      "timestamp": "2026-12-31T02:28:33.000Z",
+      "isTemplated": false
+    },
     {
       "publication": "The New York Times",
       "blueSkyHandle": "nytimes.com",
