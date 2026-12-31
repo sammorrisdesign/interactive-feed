@@ -1,6 +1,14 @@
 {
-  "lastUpdated": "2026-12-30T18:59:53.872Z",
+  "lastUpdated": "2026-12-31T15:35:23.437Z",
   "articles": [
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/artanddesign/ng-interactive/2026/dec/31/the-guardian-us-best-illustrations",
+      "headline": "Guardian US’s best illustration of 2026",
+      "image": "https://i.guim.co.uk/img/media/b50420954335a73562037a3432a2d2d2bce4207c/125_0_2250_1800/master/2250.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=659850fbc075862113d6351ee5cb180d",
+      "timestamp": "2026-12-31T14:00:52.000Z"
+    },
     {
       "publication": "The Guardian",
       "blueSkyHandle": "theguardian.com",

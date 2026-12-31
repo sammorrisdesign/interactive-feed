@@ -1,6 +1,32 @@
 {
-  "lastUpdated": "2026-12-31T07:01:34.467Z",
+  "lastUpdated": "2026-12-31T15:35:23.474Z",
   "articles": [
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/31/us/lincoln-memorial-promenade-trump.html",
+      "headline": "See Trump’s Contentious Plan for a Lincoln Memorial Promenade",
+      "image": "https://static01.nyt.com/images/2026/12/30/us/lm-promos-lincoln-memorial-promenade/lm-promos-lincoln-memorial-promenade-articleLarge.jpg",
+      "timestamp": "2026-12-31T14:52:47.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/31/travel/things-to-do-manhattan.html",
+      "headline": "36 Hours in Manhattan",
+      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/trav-36-hours-manhattan-lkwv/trav-36-hours-manhattan-lkwv-articleLarge-v2.jpg",
+      "timestamp": "2026-12-31T10:01:32.000Z",
+      "isTemplated": false
+    },
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/interactive/2026/12/31/us/dc-planning-commission-meeting.html",
+      "headline": "Read the Judge’s Ruling on the Planning Commission’s Meeting",
+      "image": "https://static01.nyt.com/images/2026/12/31/doc-govuscourtsdcd299942160-promo/doc-govuscourtsdcd299942160-promo-articleLarge.png",
+      "timestamp": "2026-12-31T11:59:01.000Z"
+    },
     {
       "publication": "The New York Times",
       "blueSkyHandle": "nytimes.com",
