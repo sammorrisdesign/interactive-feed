@@ -1,6 +1,19 @@
 {
-  "lastUpdated": "2026-12-30T18:59:57.535Z",
+  "lastUpdated": "2026-12-31T00:24:12.314Z",
   "articles": [
+    {
+      "publication": "The New York Times",
+      "blueSkyHandle": "nytimes.com",
+      "url": "https://www.nytimes.com/es/interactive/2026/12/30/espanol/america-latina/cuba-lideres-castro-trump.html",
+      "headline": "EE. UU. busca un nuevo liderazgo en Cuba. Pero las alternativas no están claras",
+      "timestamp": "2026-12-30T21:41:22.000Z"
+    },
+    {
+      "publication": "The Economist",
+      "url": "https://www.economist.com/interactive/graphic-detail/2026/12/30/2026-newspeaks",
+      "headline": "What was the biggest news of 2026?",
+      "timestamp": "2026-12-30T18:37:19.000Z"
+    },
     {
       "publication": "The New York Times",
       "blueSkyHandle": "nytimes.com",
