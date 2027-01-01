@@ -1,6 +1,14 @@
 {
-  "lastUpdated": "2026-12-31T15:35:23.437Z",
+  "lastUpdated": "2027-01-01T18:04:46.932Z",
   "articles": [
+    {
+      "publication": "The Guardian",
+      "blueSkyHandle": "theguardian.com",
+      "url": "https://www.theguardian.com/technology/ng-interactive/2027/jan/01/ai-terms-definition",
+      "headline": "How to speak AI: ‘meat proxy’, ‘agentic’ and 38 more terms for surviving our new reality",
+      "image": "https://i.guim.co.uk/img/media/d59e12590eb1b04c69de18daf09cf0416d7dd731/456_914_1481_1184/master/1481.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c4b37646b91fa2a3c372f184040c7709",
+      "timestamp": "2027-01-01T15:00:23.000Z"
+    },
     {
       "publication": "The Guardian",
       "blueSkyHandle": "theguardian.com",
